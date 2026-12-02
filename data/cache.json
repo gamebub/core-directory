@@ -107,6 +107,11 @@
       "repo": "elipsitz/n64-gamebub",
       "requested_repo": "elipsitz/n64-gamebub"
     },
+    "1472209201": {
+      "repo_id": 1472209201,
+      "repo": "florin-byte/gamebub-saturn",
+      "requested_repo": "florin-byte/gamebub-saturn"
+    },
     "1475003597": {
       "repo_id": 1475003597,
       "repo": "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-",
@@ -136,6 +141,11 @@
       "repo_id": 1480176973,
       "repo": "yankaihero/gamebub-m72",
       "requested_repo": "yankaihero/gamebub-m72"
+    },
+    "1480644137": {
+      "repo_id": 1480644137,
+      "repo": "yankaihero/gamebub-m92",
+      "requested_repo": "yankaihero/gamebub-m92"
     }
   },
   "assets": {
@@ -1247,6 +1257,76 @@
             "gamebub_rev4"
           ],
           "core_path": "yank.m72",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "821143403": {
+      "repo_id": 1472209201,
+      "repo": "florin-byte/gamebub-saturn",
+      "release_id": 465955202,
+      "release_tag": "v0.4.0",
+      "release_url": "https://github.com/florin-byte/gamebub-saturn/releases/tag/v0.4.0",
+      "published_at": "2026-12-02T07:33:51Z",
+      "allow_legacy": false,
+      "asset_id": 821143403,
+      "asset_name": "saturn-rev4-2026-12-02.zip",
+      "asset_size": 1704990,
+      "asset_sha256": "311d6fecc7c0b7b6d8bbd262b818c62a2876ead949e35b8d2e3bc4a7fc4dad41",
+      "asset_updated_at": "2026-12-02T07:33:35Z",
+      "download_url": "https://github.com/florin-byte/gamebub-saturn/releases/download/v0.4.0/saturn-rev4-2026-12-02.zip",
+      "scanned_at": "2026-12-02T13:53:50Z",
+      "cores": [
+        {
+          "id": "Retro-Bub.Saturn",
+          "name": "Sega Saturn",
+          "author": "MiSTer, Florin",
+          "description": "MiSTer Sega Saturn port for rev4: CD games from one bin with its cue, audio tracks, backup memory saves",
+          "version": "0.4.0",
+          "release_date": "2026-12-02",
+          "url": null,
+          "license": null,
+          "min_firmware": "1.0.3",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "cores/Retro-Bub.Saturn",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "821978285": {
+      "repo_id": 1480644137,
+      "repo": "yankaihero/gamebub-m92",
+      "release_id": 466216524,
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/yankaihero/gamebub-m92/releases/tag/v1.0.0",
+      "published_at": "2026-12-02T11:38:35Z",
+      "allow_legacy": false,
+      "asset_id": 821978285,
+      "asset_name": "yank.m92-gamebub-v1.0.0.zip",
+      "asset_size": 787310,
+      "asset_sha256": "3efd479a111fbe960803c268e8c9259ea8a587c38f0881c92a842318aee24e01",
+      "asset_updated_at": "2026-12-02T11:38:32Z",
+      "download_url": "https://github.com/yankaihero/gamebub-m92/releases/download/v1.0.0/yank.m92-gamebub-v1.0.0.zip",
+      "scanned_at": "2026-12-02T13:53:58Z",
+      "cores": [
+        {
+          "id": "yank.m92",
+          "name": "Irem M92",
+          "author": "MiSTer, yank",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": "2026-12-02",
+          "url": "https://github.com/yankaihero/gamebub-m92",
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "yank.m92",
           "zip_layout": "<id>"
         }
       ],
