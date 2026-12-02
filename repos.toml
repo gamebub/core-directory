@@ -95,4 +95,7 @@ repo = "yankaihero/gamebub-cps2"
 repo = "yankaihero/gamebub-m72"
 
 [[repos]]
+repo = "yankaihero/gamebub-m92"
+
+[[repos]]
 repo = "yankaihero/gamebub-mvs"
