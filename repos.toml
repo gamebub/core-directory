@@ -56,6 +56,12 @@ assets = [
 ]
 
 [[repos]]
+repo = "florin-byte/gamebub-saturn"
+assets = [
+  '-rev4-.*\.zip$',
+]
+
+[[repos]]
 repo = "HRuivo/core-chip8"
 
 [[repos]]
