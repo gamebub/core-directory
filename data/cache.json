@@ -382,75 +382,6 @@
       "warnings": [],
       "asset_sha256": "2b4b541e8aab0a3f77e65bff11e790c85e42a038d1de10cee82df4273a586a2b"
     },
-    "734564967": {
-      "repo_id": 1429210524,
-      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
-      "release_id": 441347768,
-      "release_tag": "v1.0.2",
-      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/v1.0.2",
-      "published_at": "2026-11-11T07:38:19Z",
-      "allow_legacy": true,
-      "asset_id": 734564967,
-      "asset_name": "Gamebub.zip",
-      "asset_size": 4471402,
-      "asset_updated_at": "2026-11-11T07:23:43Z",
-      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/v1.0.2/Gamebub.zip",
-      "scanned_at": "2026-11-23T06:36:21Z",
-      "cores": [
-        {
-          "id": "ToadyM.PcEngine",
-          "name": "PC Engine",
-          "author": "MiSTer / Toady M",
-          "description": null,
-          "version": "1.0.1-sgx",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-2.0",
-          "min_firmware": null,
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "core_path": "cores/ToadyM.PcEngine",
-          "zip_layout": "cores/<id>"
-        },
-        {
-          "id": "ToadyM.PcEngineCD",
-          "name": "PC Engine CD",
-          "author": "MiSTer / Toady M",
-          "description": null,
-          "version": "1.0.1",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-2.0",
-          "min_firmware": null,
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "core_path": "cores/ToadyM.PcEngineCD",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": [],
-      "asset_sha256": "fe82ce7b7b5138a59eac91bdc59949291d64c2819f15c872aef677f7c239092f"
-    },
-    "734565268": {
-      "repo_id": 1429210524,
-      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
-      "release_id": 441347768,
-      "release_tag": "v1.0.2",
-      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/v1.0.2",
-      "published_at": "2026-11-11T07:38:19Z",
-      "allow_legacy": true,
-      "asset_id": 734565268,
-      "asset_name": "src1.0.2.zip",
-      "asset_size": 421839,
-      "asset_updated_at": "2026-11-11T07:23:46Z",
-      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/v1.0.2/src1.0.2.zip",
-      "scanned_at": "2026-11-23T06:36:21Z",
-      "cores": [],
-      "warnings": [],
-      "asset_sha256": "fcc51575e2c16404a216d3040c42718399b7bc9172f685b16d2b36361d98b526"
-    },
     "747400648": {
       "repo_id": 1457723580,
       "repo": "bobbobbaobab/gamebub-mister-gba",
@@ -1331,6 +1262,136 @@
         }
       ],
       "warnings": []
+    },
+    "826078280": {
+      "repo_id": 1429210524,
+      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
+      "release_id": 467389784,
+      "release_tag": "1.0.2",
+      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.2",
+      "published_at": "2026-12-03T07:41:48Z",
+      "allow_legacy": false,
+      "asset_id": 826078280,
+      "asset_name": "PcEngine_Gamebub.zip",
+      "asset_size": 657389,
+      "asset_sha256": "c4a42c705e875005d81ce0186c2bf9da9eef93f98ce47f9542968d5d7c607413",
+      "asset_updated_at": "2026-12-03T07:30:51Z",
+      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.2/PcEngine_Gamebub.zip",
+      "scanned_at": "2026-12-03T18:13:55Z",
+      "cores": [
+        {
+          "id": "ToadyM.PcEngine",
+          "name": "PC Engine",
+          "author": "MiSTer / Toady M",
+          "description": null,
+          "version": "1.0.2-sgx",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-2.0",
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "cores/ToadyM.PcEngine",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "826078514": {
+      "repo_id": 1429210524,
+      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
+      "release_id": 467389784,
+      "release_tag": "1.0.2",
+      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.2",
+      "published_at": "2026-12-03T07:41:48Z",
+      "allow_legacy": false,
+      "asset_id": 826078514,
+      "asset_name": "PcEngineCD_Gamebub.zip",
+      "asset_size": 727788,
+      "asset_sha256": "7e915b922c80948f7df1bc542761a8da36068d3baae43f7363065882cab323df",
+      "asset_updated_at": "2026-12-03T07:30:55Z",
+      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.2/PcEngineCD_Gamebub.zip",
+      "scanned_at": "2026-12-03T18:13:55Z",
+      "cores": [
+        {
+          "id": "ToadyM.PcEngineCD",
+          "name": "PC Engine CD",
+          "author": "MiSTer / Toady M",
+          "description": null,
+          "version": "1.0.2",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-2.0",
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "cores/ToadyM.PcEngineCD",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "826961078": {
+      "repo_id": 1476576894,
+      "repo": "yankaihero/gamebub-cps1",
+      "release_id": 467661513,
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/yankaihero/gamebub-cps1/releases/tag/v1.1.0",
+      "published_at": "2026-12-03T11:44:11Z",
+      "allow_legacy": false,
+      "asset_id": 826961078,
+      "asset_name": "yank.cps1_v1.1.0.zip",
+      "asset_size": 463802,
+      "asset_sha256": "38591fe8d247897c655a0f3de64e0ab36da62265457ef71d31bc663991885369",
+      "asset_updated_at": "2026-12-03T11:49:49Z",
+      "download_url": "https://github.com/yankaihero/gamebub-cps1/releases/download/v1.1.0/yank.cps1_v1.1.0.zip",
+      "scanned_at": "2026-12-03T18:14:00Z",
+      "cores": [],
+      "warnings": [
+        "yank.CPS1/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
+      ]
+    },
+    "827009023": {
+      "repo_id": 1477232806,
+      "repo": "yankaihero/gamebub-cps15",
+      "release_id": 467684114,
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/yankaihero/gamebub-cps15/releases/tag/v1.1.0",
+      "published_at": "2026-12-03T12:04:36Z",
+      "allow_legacy": false,
+      "asset_id": 827009023,
+      "asset_name": "yank.cps15_v1.1.0.zip",
+      "asset_size": 434667,
+      "asset_sha256": "375aa9a6c094b85c49d4a9703248c00c0bdbed739195b3e808bc5c74dedb2189",
+      "asset_updated_at": "2026-12-03T12:04:32Z",
+      "download_url": "https://github.com/yankaihero/gamebub-cps15/releases/download/v1.1.0/yank.cps15_v1.1.0.zip",
+      "scanned_at": "2026-12-03T18:14:01Z",
+      "cores": [],
+      "warnings": [
+        "yank.CPS15/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
+      ]
+    },
+    "827070883": {
+      "repo_id": 1477779491,
+      "repo": "yankaihero/gamebub-cps2",
+      "release_id": 467703712,
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/yankaihero/gamebub-cps2/releases/tag/v1.1.0",
+      "published_at": "2026-12-03T12:21:24Z",
+      "allow_legacy": false,
+      "asset_id": 827070883,
+      "asset_name": "yank.cps2_v1.1.0.zip",
+      "asset_size": 453211,
+      "asset_sha256": "74c7cac12dcc06a4486a2f54efc259374904333a42adfcaaf5674f02347a4d6c",
+      "asset_updated_at": "2026-12-03T12:21:21Z",
+      "download_url": "https://github.com/yankaihero/gamebub-cps2/releases/download/v1.1.0/yank.cps2_v1.1.0.zip",
+      "scanned_at": "2026-12-03T18:14:02Z",
+      "cores": [],
+      "warnings": [
+        "yank.CPS2/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
+      ]
     }
   }
 }
