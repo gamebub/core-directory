@@ -146,6 +146,16 @@
       "repo_id": 1480644137,
       "repo": "yankaihero/gamebub-m92",
       "requested_repo": "yankaihero/gamebub-m92"
+    },
+    "1483163920": {
+      "repo_id": 1483163920,
+      "repo": "yankaihero/gamebub-deco16",
+      "requested_repo": "yankaihero/gamebub-deco16"
+    },
+    "1483417951": {
+      "repo_id": 1483417951,
+      "repo": "yankaihero/gamebub-boogiewings",
+      "requested_repo": "yankaihero/gamebub-boogiewings"
     }
   },
   "assets": {
@@ -1412,6 +1422,76 @@
       "warnings": [
         "yank.NeoGeo/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
       ]
+    },
+    "831067801": {
+      "repo_id": 1483163920,
+      "repo": "yankaihero/gamebub-deco16",
+      "release_id": 468836725,
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/yankaihero/gamebub-deco16/releases/tag/v1.0.0",
+      "published_at": "2026-12-04T07:48:33Z",
+      "allow_legacy": false,
+      "asset_id": 831067801,
+      "asset_name": "yank.deco16-v1.0.0.zip",
+      "asset_size": 574222,
+      "asset_sha256": "8280f91520ecb5b49246820ffebbe2fb9b5046974808e4733a242c39b328aa4a",
+      "asset_updated_at": "2026-12-04T07:48:31Z",
+      "download_url": "https://github.com/yankaihero/gamebub-deco16/releases/download/v1.0.0/yank.deco16-v1.0.0.zip",
+      "scanned_at": "2026-12-04T12:51:29Z",
+      "cores": [
+        {
+          "id": "yank.deco16",
+          "name": "Data East DECO-16",
+          "author": "MiSTer, yank",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": "2026-12-04",
+          "url": "https://github.com/yankaihero/gamebub-deco16",
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "yank.deco16",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "831905989": {
+      "repo_id": 1483417951,
+      "repo": "yankaihero/gamebub-boogiewings",
+      "release_id": 469081109,
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/yankaihero/gamebub-boogiewings/releases/tag/v1.0.0",
+      "published_at": "2026-12-04T11:40:19Z",
+      "allow_legacy": false,
+      "asset_id": 831905989,
+      "asset_name": "yank.BoogieWings_rev4.zip",
+      "asset_size": 1106488,
+      "asset_sha256": "8e27bd1ac5e41c35a1bd8c12552b23d50cd886545ed76ff1f3d9301a15e6cb6f",
+      "asset_updated_at": "2026-12-04T11:39:48Z",
+      "download_url": "https://github.com/yankaihero/gamebub-boogiewings/releases/download/v1.0.0/yank.BoogieWings_rev4.zip",
+      "scanned_at": "2026-12-04T12:51:26Z",
+      "cores": [
+        {
+          "id": "yank.BoogieWings",
+          "name": "Boogie Wings (DECO-16)",
+          "author": "rmonic79, yank",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": "2026-12-04",
+          "url": "https://github.com/yankaihero/gamebub-boogiewings",
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "yank.BoogieWings",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
     }
   }
 }
