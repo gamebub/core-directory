@@ -1193,41 +1193,6 @@
       ],
       "warnings": []
     },
-    "821143403": {
-      "repo_id": 1472209201,
-      "repo": "florin-byte/gamebub-saturn",
-      "release_id": 465955202,
-      "release_tag": "v0.4.0",
-      "release_url": "https://github.com/florin-byte/gamebub-saturn/releases/tag/v0.4.0",
-      "published_at": "2026-12-02T07:33:51Z",
-      "allow_legacy": false,
-      "asset_id": 821143403,
-      "asset_name": "saturn-rev4-2026-12-02.zip",
-      "asset_size": 1704990,
-      "asset_sha256": "311d6fecc7c0b7b6d8bbd262b818c62a2876ead949e35b8d2e3bc4a7fc4dad41",
-      "asset_updated_at": "2026-12-02T07:33:35Z",
-      "download_url": "https://github.com/florin-byte/gamebub-saturn/releases/download/v0.4.0/saturn-rev4-2026-12-02.zip",
-      "scanned_at": "2026-12-02T13:53:50Z",
-      "cores": [
-        {
-          "id": "Retro-Bub.Saturn",
-          "name": "Sega Saturn",
-          "author": "MiSTer, Florin",
-          "description": "MiSTer Sega Saturn port for rev4: CD games from one bin with its cue, audio tracks, backup memory saves",
-          "version": "0.4.0",
-          "release_date": "2026-12-02",
-          "url": null,
-          "license": null,
-          "min_firmware": "1.0.3",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "core_path": "cores/Retro-Bub.Saturn",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
     "821978285": {
       "repo_id": 1480644137,
       "repo": "yankaihero/gamebub-m92",
@@ -1391,6 +1356,61 @@
       "cores": [],
       "warnings": [
         "yank.CPS2/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
+      ]
+    },
+    "828638412": {
+      "repo_id": 1472209201,
+      "repo": "florin-byte/gamebub-saturn",
+      "release_id": 468223103,
+      "release_tag": "v0.4.1",
+      "release_url": "https://github.com/florin-byte/gamebub-saturn/releases/tag/v0.4.1",
+      "published_at": "2026-12-03T19:14:04Z",
+      "allow_legacy": false,
+      "asset_id": 828638412,
+      "asset_name": "saturn-rev4-2026-12-03.zip",
+      "asset_size": 1703963,
+      "asset_sha256": "3d2ff15d891debc3d8d02e0df1139de9f74b4965282d3448371390d97d6ecb0d",
+      "asset_updated_at": "2026-12-03T19:13:59Z",
+      "download_url": "https://github.com/florin-byte/gamebub-saturn/releases/download/v0.4.1/saturn-rev4-2026-12-03.zip",
+      "scanned_at": "2026-12-04T09:45:10Z",
+      "cores": [
+        {
+          "id": "Retro-Bub.Saturn",
+          "name": "Sega Saturn",
+          "author": "MiSTer, Florin",
+          "description": "MiSTer Sega Saturn port for rev4: CD games from one bin with its cue, audio tracks, backup memory saves",
+          "version": "0.4.1",
+          "release_date": "2026-12-03",
+          "url": null,
+          "license": null,
+          "min_firmware": "1.0.3",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "cores/Retro-Bub.Saturn",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "830106040": {
+      "repo_id": 1478762434,
+      "repo": "yankaihero/gamebub-mvs",
+      "release_id": 468609125,
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/yankaihero/gamebub-mvs/releases/tag/v1.1.0",
+      "published_at": "2026-12-04T02:31:41Z",
+      "allow_legacy": false,
+      "asset_id": 830106040,
+      "asset_name": "yank.NeoGeo_v1.1.0.zip",
+      "asset_size": 882622,
+      "asset_sha256": "e4bc07d7cf76eb6182a942a331d66bf52227654133aff7c213517e9d0794d306",
+      "asset_updated_at": "2026-12-04T02:31:38Z",
+      "download_url": "https://github.com/yankaihero/gamebub-mvs/releases/download/v1.1.0/yank.NeoGeo_v1.1.0.zip",
+      "scanned_at": "2026-12-04T09:45:18Z",
+      "cores": [],
+      "warnings": [
+        "yank.NeoGeo/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
       ]
     }
   }
