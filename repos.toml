@@ -83,6 +83,9 @@ repo = "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-"
 repo = "Wenwald/gamebub-2600"
 
 [[repos]]
+repo = "yankaihero/gamebub-boogiewings"
+
+[[repos]]
 repo = "yankaihero/gamebub-cps1"
 
 [[repos]]
