@@ -74,13 +74,13 @@ repo = "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub"
 repo = "Tsudakawa/Sega-System-1-game-bub-core-"
 
 [[repos]]
+repo = "Tsudakawa/Taito-Aska-Arcade-Mister-Core-for-Game-Bub"
+
+[[repos]]
 repo = "Tsudakawa/Tecmo-Arcade-Classics-Game-bub-core-"
 
 [[repos]]
 repo = "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-"
-
-[[repos]]
-repo = "Tsudakawa/Taito-Aska-Arcade-Mister-Core-for-Game-Bub"
 
 [[repos]]
 repo = "Wenwald/gamebub-2600"
