@@ -56,6 +56,12 @@ assets = [
 ]
 
 [[repos]]
+repo = "florin-byte/gamebub-saturn"
+assets = [
+  '-rev4-.*\.zip$',
+]
+
+[[repos]]
 repo = "HRuivo/core-chip8"
 
 [[repos]]
@@ -77,6 +83,9 @@ repo = "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-"
 repo = "Wenwald/gamebub-2600"
 
 [[repos]]
+repo = "yankaihero/gamebub-boogiewings"
+
+[[repos]]
 repo = "yankaihero/gamebub-cps1"
 
 [[repos]]
@@ -84,3 +93,15 @@ repo = "yankaihero/gamebub-cps15"
 
 [[repos]]
 repo = "yankaihero/gamebub-cps2"
+
+[[repos]]
+repo = "yankaihero/gamebub-deco16"
+
+[[repos]]
+repo = "yankaihero/gamebub-m72"
+
+[[repos]]
+repo = "yankaihero/gamebub-m92"
+
+[[repos]]
+repo = "yankaihero/gamebub-mvs"

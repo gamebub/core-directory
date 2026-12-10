@@ -107,6 +107,16 @@
       "repo": "elipsitz/n64-gamebub",
       "requested_repo": "elipsitz/n64-gamebub"
     },
+    "1472209201": {
+      "repo_id": 1472209201,
+      "repo": "florin-byte/gamebub-saturn",
+      "requested_repo": "florin-byte/gamebub-saturn"
+    },
+    "1475003597": {
+      "repo_id": 1475003597,
+      "repo": "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-",
+      "requested_repo": "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-"
+    },
     "1476576894": {
       "repo_id": 1476576894,
       "repo": "yankaihero/gamebub-cps1",
@@ -121,6 +131,31 @@
       "repo_id": 1477779491,
       "repo": "yankaihero/gamebub-cps2",
       "requested_repo": "yankaihero/gamebub-cps2"
+    },
+    "1478762434": {
+      "repo_id": 1478762434,
+      "repo": "yankaihero/gamebub-mvs",
+      "requested_repo": "yankaihero/gamebub-mvs"
+    },
+    "1480176973": {
+      "repo_id": 1480176973,
+      "repo": "yankaihero/gamebub-m72",
+      "requested_repo": "yankaihero/gamebub-m72"
+    },
+    "1480644137": {
+      "repo_id": 1480644137,
+      "repo": "yankaihero/gamebub-m92",
+      "requested_repo": "yankaihero/gamebub-m92"
+    },
+    "1483163920": {
+      "repo_id": 1483163920,
+      "repo": "yankaihero/gamebub-deco16",
+      "requested_repo": "yankaihero/gamebub-deco16"
+    },
+    "1483417951": {
+      "repo_id": 1483417951,
+      "repo": "yankaihero/gamebub-boogiewings",
+      "requested_repo": "yankaihero/gamebub-boogiewings"
     }
   },
   "assets": {
@@ -356,75 +391,6 @@
       ],
       "warnings": [],
       "asset_sha256": "2b4b541e8aab0a3f77e65bff11e790c85e42a038d1de10cee82df4273a586a2b"
-    },
-    "734564967": {
-      "repo_id": 1429210524,
-      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
-      "release_id": 441347768,
-      "release_tag": "v1.0.2",
-      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/v1.0.2",
-      "published_at": "2026-11-11T07:38:19Z",
-      "allow_legacy": true,
-      "asset_id": 734564967,
-      "asset_name": "Gamebub.zip",
-      "asset_size": 4471402,
-      "asset_updated_at": "2026-11-11T07:23:43Z",
-      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/v1.0.2/Gamebub.zip",
-      "scanned_at": "2026-11-23T06:36:21Z",
-      "cores": [
-        {
-          "id": "ToadyM.PcEngine",
-          "name": "PC Engine",
-          "author": "MiSTer / Toady M",
-          "description": null,
-          "version": "1.0.1-sgx",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-2.0",
-          "min_firmware": null,
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "core_path": "cores/ToadyM.PcEngine",
-          "zip_layout": "cores/<id>"
-        },
-        {
-          "id": "ToadyM.PcEngineCD",
-          "name": "PC Engine CD",
-          "author": "MiSTer / Toady M",
-          "description": null,
-          "version": "1.0.1",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-2.0",
-          "min_firmware": null,
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "core_path": "cores/ToadyM.PcEngineCD",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": [],
-      "asset_sha256": "fe82ce7b7b5138a59eac91bdc59949291d64c2819f15c872aef677f7c239092f"
-    },
-    "734565268": {
-      "repo_id": 1429210524,
-      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
-      "release_id": 441347768,
-      "release_tag": "v1.0.2",
-      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/v1.0.2",
-      "published_at": "2026-11-11T07:38:19Z",
-      "allow_legacy": true,
-      "asset_id": 734565268,
-      "asset_name": "src1.0.2.zip",
-      "asset_size": 421839,
-      "asset_updated_at": "2026-11-11T07:23:46Z",
-      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/v1.0.2/src1.0.2.zip",
-      "scanned_at": "2026-11-23T06:36:21Z",
-      "cores": [],
-      "warnings": [],
-      "asset_sha256": "fcc51575e2c16404a216d3040c42718399b7bc9172f685b16d2b36361d98b526"
     },
     "747400648": {
       "repo_id": 1457723580,
@@ -887,111 +853,6 @@
       ],
       "warnings": []
     },
-    "810642725": {
-      "repo_id": 1354828824,
-      "repo": "neutralinsomniac/gamebub",
-      "release_id": 462817877,
-      "release_tag": "0.2.2",
-      "release_url": "https://github.com/neutralinsomniac/gamebub/releases/tag/0.2.2",
-      "published_at": "2026-11-30T01:40:37Z",
-      "allow_legacy": false,
-      "asset_id": 810642725,
-      "asset_name": "jeremy.NES-0.2.2.zip",
-      "asset_size": 1162473,
-      "asset_sha256": "eb0eb306dff2d1684b72f1ff13c9a0bd447a6e65204b609bd42983f73ba83c57",
-      "asset_updated_at": "2026-11-30T01:40:28Z",
-      "download_url": "https://github.com/neutralinsomniac/gamebub/releases/download/0.2.2/jeremy.NES-0.2.2.zip",
-      "scanned_at": "2026-11-30T02:14:20Z",
-      "cores": [
-        {
-          "id": "jeremy.NES",
-          "name": "Nintendo (NES)",
-          "author": "jeremy",
-          "description": "MiSTer NES port with iNES/NES 2.0, FDS, NSF, expansion audio, save states, CRT filter, and dock multiplayer",
-          "version": "0.2.2",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-3.0-or-later",
-          "min_firmware": "1.1.0-beta.5",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "core_path": "jeremy.NES",
-          "zip_layout": "<id>"
-        }
-      ],
-      "warnings": []
-    },
-    "810642741": {
-      "repo_id": 1354828824,
-      "repo": "neutralinsomniac/gamebub",
-      "release_id": 462817877,
-      "release_tag": "0.2.2",
-      "release_url": "https://github.com/neutralinsomniac/gamebub/releases/tag/0.2.2",
-      "published_at": "2026-11-30T01:40:37Z",
-      "allow_legacy": false,
-      "asset_id": 810642741,
-      "asset_name": "jeremy.PSX-0.2.2.zip",
-      "asset_size": 1453956,
-      "asset_sha256": "79a59e81eb77ad83a0d1cfc344d51266e67a1798421fc754ea08230744a9fba7",
-      "asset_updated_at": "2026-11-30T01:40:28Z",
-      "download_url": "https://github.com/neutralinsomniac/gamebub/releases/download/0.2.2/jeremy.PSX-0.2.2.zip",
-      "scanned_at": "2026-11-30T02:14:20Z",
-      "cores": [
-        {
-          "id": "jeremy.PSX",
-          "name": "PlayStation",
-          "author": "jeremy",
-          "description": "MiSTer PlayStation port with on-demand disc streaming, memory cards, save states, CRT filter, and dock support",
-          "version": "0.2.2",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-2.0-only",
-          "min_firmware": "1.1.0-beta.5",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "core_path": "jeremy.PSX",
-          "zip_layout": "<id>"
-        }
-      ],
-      "warnings": []
-    },
-    "810642758": {
-      "repo_id": 1354828824,
-      "repo": "neutralinsomniac/gamebub",
-      "release_id": 462817877,
-      "release_tag": "0.2.2",
-      "release_url": "https://github.com/neutralinsomniac/gamebub/releases/tag/0.2.2",
-      "published_at": "2026-11-30T01:40:37Z",
-      "allow_legacy": false,
-      "asset_id": 810642758,
-      "asset_name": "jeremy.SNES-0.2.2.zip",
-      "asset_size": 1516571,
-      "asset_sha256": "a7f9d344c3a40dddd9ceaf97add2315701c4834e7f328fef01c9d0ab4d07289c",
-      "asset_updated_at": "2026-11-30T01:40:28Z",
-      "download_url": "https://github.com/neutralinsomniac/gamebub/releases/download/0.2.2/jeremy.SNES-0.2.2.zip",
-      "scanned_at": "2026-11-30T02:14:20Z",
-      "cores": [
-        {
-          "id": "jeremy.SNES",
-          "name": "Super Nintendo",
-          "author": "jeremy",
-          "description": "MiSTer SNES port with Super FX, SA-1, CX4, DSP-1/2/3/4, S-DD1, save states, and CRT filter",
-          "version": "0.2.2",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-3.0-or-later",
-          "min_firmware": "1.1.0-beta.5",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "core_path": "jeremy.SNES",
-          "zip_layout": "<id>"
-        }
-      ],
-      "warnings": []
-    },
     "811129420": {
       "repo_id": 1440260135,
       "repo": "Tsudakawa/Sega-System-1-game-bub-core-",
@@ -1127,6 +988,506 @@
             "gamebub_rev4"
           ],
           "core_path": "yank.CPS2",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "815663768": {
+      "repo_id": 1478762434,
+      "repo": "yankaihero/gamebub-mvs",
+      "release_id": 464256996,
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/yankaihero/gamebub-mvs/releases/tag/v1.0.0",
+      "published_at": "2026-12-01T03:51:39Z",
+      "allow_legacy": false,
+      "asset_id": 815663768,
+      "asset_name": "yank.NeoGeo-v1.0.0.zip",
+      "asset_size": 878808,
+      "asset_sha256": "848fff7234fa3ea4e4b9f357260605f164fc7181ebee80420898febef26b754e",
+      "asset_updated_at": "2026-12-01T03:51:36Z",
+      "download_url": "https://github.com/yankaihero/gamebub-mvs/releases/download/v1.0.0/yank.NeoGeo-v1.0.0.zip",
+      "scanned_at": "2026-12-01T04:20:10Z",
+      "cores": [
+        {
+          "id": "yank.NeoGeo",
+          "name": "SNK Neo Geo",
+          "author": "Furrtek, MiSTer, yank",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": "2026-12-01",
+          "url": "https://github.com/yankaihero/gamebub-mvs",
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "yank.NeoGeo",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "816169216": {
+      "repo_id": 1475003597,
+      "repo": "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-",
+      "release_id": 464384157,
+      "release_tag": "1.0.1",
+      "release_url": "https://github.com/Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-/releases/tag/1.0.1",
+      "published_at": "2026-12-01T07:00:21Z",
+      "allow_legacy": false,
+      "asset_id": 816169216,
+      "asset_name": "gamebub.zip",
+      "asset_size": 613656,
+      "asset_sha256": "3b21ca3679d112d585ecaa970d0b78dea7448ddfb180326f8416c9a60356ae6b",
+      "asset_updated_at": "2026-12-01T06:52:36Z",
+      "download_url": "https://github.com/Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-/releases/download/1.0.1/gamebub.zip",
+      "scanned_at": "2026-12-01T19:29:34Z",
+      "cores": [
+        {
+          "id": "Toadym.wonderswan",
+          "name": "WonderSwan",
+          "author": "MiSTer / Toady M",
+          "description": null,
+          "version": "1.0.1",
+          "release_date": null,
+          "url": null,
+          "license": null,
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "cores/Toadym.wonderswan",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "818459614": {
+      "repo_id": 1354828824,
+      "repo": "neutralinsomniac/gamebub",
+      "release_id": 465128555,
+      "release_tag": "0.2.3",
+      "release_url": "https://github.com/neutralinsomniac/gamebub/releases/tag/0.2.3",
+      "published_at": "2026-12-01T17:25:29Z",
+      "allow_legacy": false,
+      "asset_id": 818459614,
+      "asset_name": "jeremy.NES-0.2.3.zip",
+      "asset_size": 1172546,
+      "asset_sha256": "320eedce120e0ca19ae1ed42c01798ae9bf977291b639ce03d16c3f966df89ec",
+      "asset_updated_at": "2026-12-01T17:25:29Z",
+      "download_url": "https://github.com/neutralinsomniac/gamebub/releases/download/0.2.3/jeremy.NES-0.2.3.zip",
+      "scanned_at": "2026-12-01T19:29:29Z",
+      "cores": [
+        {
+          "id": "jeremy.NES",
+          "name": "Nintendo (NES)",
+          "author": "jeremy",
+          "description": "MiSTer NES port with iNES/NES 2.0, FDS, NSF, expansion audio, save states, CRT filter, and dock multiplayer",
+          "version": "0.2.3",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta.5",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "jeremy.NES",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "818459615": {
+      "repo_id": 1354828824,
+      "repo": "neutralinsomniac/gamebub",
+      "release_id": 465128555,
+      "release_tag": "0.2.3",
+      "release_url": "https://github.com/neutralinsomniac/gamebub/releases/tag/0.2.3",
+      "published_at": "2026-12-01T17:25:29Z",
+      "allow_legacy": false,
+      "asset_id": 818459615,
+      "asset_name": "jeremy.SNES-0.2.3.zip",
+      "asset_size": 1516571,
+      "asset_sha256": "06d26f8b365b73bb455cb8503bba835acfbc9d9689d50bf0abb9287dd815d007",
+      "asset_updated_at": "2026-12-01T17:25:29Z",
+      "download_url": "https://github.com/neutralinsomniac/gamebub/releases/download/0.2.3/jeremy.SNES-0.2.3.zip",
+      "scanned_at": "2026-12-01T19:29:29Z",
+      "cores": [
+        {
+          "id": "jeremy.SNES",
+          "name": "Super Nintendo",
+          "author": "jeremy",
+          "description": "MiSTer SNES port with Super FX, SA-1, CX4, DSP-1/2/3/4, S-DD1, save states, and CRT filter",
+          "version": "0.2.3",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta.5",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "jeremy.SNES",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "818459619": {
+      "repo_id": 1354828824,
+      "repo": "neutralinsomniac/gamebub",
+      "release_id": 465128555,
+      "release_tag": "0.2.3",
+      "release_url": "https://github.com/neutralinsomniac/gamebub/releases/tag/0.2.3",
+      "published_at": "2026-12-01T17:25:29Z",
+      "allow_legacy": false,
+      "asset_id": 818459619,
+      "asset_name": "jeremy.PSX-0.2.3.zip",
+      "asset_size": 1453956,
+      "asset_sha256": "da8a7b4df3ba2de81e8c4440e66787b7555960295e78ace44ffc2ef8b58d4fcc",
+      "asset_updated_at": "2026-12-01T17:25:29Z",
+      "download_url": "https://github.com/neutralinsomniac/gamebub/releases/download/0.2.3/jeremy.PSX-0.2.3.zip",
+      "scanned_at": "2026-12-01T19:29:29Z",
+      "cores": [
+        {
+          "id": "jeremy.PSX",
+          "name": "PlayStation",
+          "author": "jeremy",
+          "description": "MiSTer PlayStation port with on-demand disc streaming, memory cards, save states, CRT filter, and dock support",
+          "version": "0.2.3",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-2.0-only",
+          "min_firmware": "1.1.0-beta.5",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "jeremy.PSX",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "820435878": {
+      "repo_id": 1480176973,
+      "repo": "yankaihero/gamebub-m72",
+      "release_id": 465775187,
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/yankaihero/gamebub-m72/releases/tag/v1.0.0",
+      "published_at": "2026-12-02T03:30:04Z",
+      "allow_legacy": false,
+      "asset_id": 820435878,
+      "asset_name": "gamebub-m72-v1.0.0-gamebub_rev4.zip",
+      "asset_size": 952116,
+      "asset_sha256": "e68c0850102787becd10080c76cd379892e422e903b76f46f6eefa8d8fc10f90",
+      "asset_updated_at": "2026-12-02T03:30:02Z",
+      "download_url": "https://github.com/yankaihero/gamebub-m72/releases/download/v1.0.0/gamebub-m72-v1.0.0-gamebub_rev4.zip",
+      "scanned_at": "2026-12-02T04:31:05Z",
+      "cores": [
+        {
+          "id": "yank.m72",
+          "name": "Irem M72",
+          "author": "MiSTer, yank",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": "2026-12-01",
+          "url": "https://github.com/yankaihero/gamebub-m72",
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "yank.m72",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "821978285": {
+      "repo_id": 1480644137,
+      "repo": "yankaihero/gamebub-m92",
+      "release_id": 466216524,
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/yankaihero/gamebub-m92/releases/tag/v1.0.0",
+      "published_at": "2026-12-02T11:38:35Z",
+      "allow_legacy": false,
+      "asset_id": 821978285,
+      "asset_name": "yank.m92-gamebub-v1.0.0.zip",
+      "asset_size": 787310,
+      "asset_sha256": "3efd479a111fbe960803c268e8c9259ea8a587c38f0881c92a842318aee24e01",
+      "asset_updated_at": "2026-12-02T11:38:32Z",
+      "download_url": "https://github.com/yankaihero/gamebub-m92/releases/download/v1.0.0/yank.m92-gamebub-v1.0.0.zip",
+      "scanned_at": "2026-12-02T13:53:58Z",
+      "cores": [
+        {
+          "id": "yank.m92",
+          "name": "Irem M92",
+          "author": "MiSTer, yank",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": "2026-12-02",
+          "url": "https://github.com/yankaihero/gamebub-m92",
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "yank.m92",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "826078280": {
+      "repo_id": 1429210524,
+      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
+      "release_id": 467389784,
+      "release_tag": "1.0.2",
+      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.2",
+      "published_at": "2026-12-03T07:41:48Z",
+      "allow_legacy": false,
+      "asset_id": 826078280,
+      "asset_name": "PcEngine_Gamebub.zip",
+      "asset_size": 657389,
+      "asset_sha256": "c4a42c705e875005d81ce0186c2bf9da9eef93f98ce47f9542968d5d7c607413",
+      "asset_updated_at": "2026-12-03T07:30:51Z",
+      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.2/PcEngine_Gamebub.zip",
+      "scanned_at": "2026-12-03T18:13:55Z",
+      "cores": [
+        {
+          "id": "ToadyM.PcEngine",
+          "name": "PC Engine",
+          "author": "MiSTer / Toady M",
+          "description": null,
+          "version": "1.0.2-sgx",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-2.0",
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "cores/ToadyM.PcEngine",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "826078514": {
+      "repo_id": 1429210524,
+      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
+      "release_id": 467389784,
+      "release_tag": "1.0.2",
+      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.2",
+      "published_at": "2026-12-03T07:41:48Z",
+      "allow_legacy": false,
+      "asset_id": 826078514,
+      "asset_name": "PcEngineCD_Gamebub.zip",
+      "asset_size": 727788,
+      "asset_sha256": "7e915b922c80948f7df1bc542761a8da36068d3baae43f7363065882cab323df",
+      "asset_updated_at": "2026-12-03T07:30:55Z",
+      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.2/PcEngineCD_Gamebub.zip",
+      "scanned_at": "2026-12-03T18:13:55Z",
+      "cores": [
+        {
+          "id": "ToadyM.PcEngineCD",
+          "name": "PC Engine CD",
+          "author": "MiSTer / Toady M",
+          "description": null,
+          "version": "1.0.2",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-2.0",
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "cores/ToadyM.PcEngineCD",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "826961078": {
+      "repo_id": 1476576894,
+      "repo": "yankaihero/gamebub-cps1",
+      "release_id": 467661513,
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/yankaihero/gamebub-cps1/releases/tag/v1.1.0",
+      "published_at": "2026-12-03T11:44:11Z",
+      "allow_legacy": false,
+      "asset_id": 826961078,
+      "asset_name": "yank.cps1_v1.1.0.zip",
+      "asset_size": 463802,
+      "asset_sha256": "38591fe8d247897c655a0f3de64e0ab36da62265457ef71d31bc663991885369",
+      "asset_updated_at": "2026-12-03T11:49:49Z",
+      "download_url": "https://github.com/yankaihero/gamebub-cps1/releases/download/v1.1.0/yank.cps1_v1.1.0.zip",
+      "scanned_at": "2026-12-03T18:14:00Z",
+      "cores": [],
+      "warnings": [
+        "yank.CPS1/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
+      ]
+    },
+    "827009023": {
+      "repo_id": 1477232806,
+      "repo": "yankaihero/gamebub-cps15",
+      "release_id": 467684114,
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/yankaihero/gamebub-cps15/releases/tag/v1.1.0",
+      "published_at": "2026-12-03T12:04:36Z",
+      "allow_legacy": false,
+      "asset_id": 827009023,
+      "asset_name": "yank.cps15_v1.1.0.zip",
+      "asset_size": 434667,
+      "asset_sha256": "375aa9a6c094b85c49d4a9703248c00c0bdbed739195b3e808bc5c74dedb2189",
+      "asset_updated_at": "2026-12-03T12:04:32Z",
+      "download_url": "https://github.com/yankaihero/gamebub-cps15/releases/download/v1.1.0/yank.cps15_v1.1.0.zip",
+      "scanned_at": "2026-12-03T18:14:01Z",
+      "cores": [],
+      "warnings": [
+        "yank.CPS15/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
+      ]
+    },
+    "827070883": {
+      "repo_id": 1477779491,
+      "repo": "yankaihero/gamebub-cps2",
+      "release_id": 467703712,
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/yankaihero/gamebub-cps2/releases/tag/v1.1.0",
+      "published_at": "2026-12-03T12:21:24Z",
+      "allow_legacy": false,
+      "asset_id": 827070883,
+      "asset_name": "yank.cps2_v1.1.0.zip",
+      "asset_size": 453211,
+      "asset_sha256": "74c7cac12dcc06a4486a2f54efc259374904333a42adfcaaf5674f02347a4d6c",
+      "asset_updated_at": "2026-12-03T12:21:21Z",
+      "download_url": "https://github.com/yankaihero/gamebub-cps2/releases/download/v1.1.0/yank.cps2_v1.1.0.zip",
+      "scanned_at": "2026-12-03T18:14:02Z",
+      "cores": [],
+      "warnings": [
+        "yank.CPS2/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
+      ]
+    },
+    "828638412": {
+      "repo_id": 1472209201,
+      "repo": "florin-byte/gamebub-saturn",
+      "release_id": 468223103,
+      "release_tag": "v0.4.1",
+      "release_url": "https://github.com/florin-byte/gamebub-saturn/releases/tag/v0.4.1",
+      "published_at": "2026-12-03T19:14:04Z",
+      "allow_legacy": false,
+      "asset_id": 828638412,
+      "asset_name": "saturn-rev4-2026-12-03.zip",
+      "asset_size": 1703963,
+      "asset_sha256": "3d2ff15d891debc3d8d02e0df1139de9f74b4965282d3448371390d97d6ecb0d",
+      "asset_updated_at": "2026-12-03T19:13:59Z",
+      "download_url": "https://github.com/florin-byte/gamebub-saturn/releases/download/v0.4.1/saturn-rev4-2026-12-03.zip",
+      "scanned_at": "2026-12-04T09:45:10Z",
+      "cores": [
+        {
+          "id": "Retro-Bub.Saturn",
+          "name": "Sega Saturn",
+          "author": "MiSTer, Florin",
+          "description": "MiSTer Sega Saturn port for rev4: CD games from one bin with its cue, audio tracks, backup memory saves",
+          "version": "0.4.1",
+          "release_date": "2026-12-03",
+          "url": null,
+          "license": null,
+          "min_firmware": "1.0.3",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "cores/Retro-Bub.Saturn",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "830106040": {
+      "repo_id": 1478762434,
+      "repo": "yankaihero/gamebub-mvs",
+      "release_id": 468609125,
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/yankaihero/gamebub-mvs/releases/tag/v1.1.0",
+      "published_at": "2026-12-04T02:31:41Z",
+      "allow_legacy": false,
+      "asset_id": 830106040,
+      "asset_name": "yank.NeoGeo_v1.1.0.zip",
+      "asset_size": 882622,
+      "asset_sha256": "e4bc07d7cf76eb6182a942a331d66bf52227654133aff7c213517e9d0794d306",
+      "asset_updated_at": "2026-12-04T02:31:38Z",
+      "download_url": "https://github.com/yankaihero/gamebub-mvs/releases/download/v1.1.0/yank.NeoGeo_v1.1.0.zip",
+      "scanned_at": "2026-12-04T09:45:18Z",
+      "cores": [],
+      "warnings": [
+        "yank.NeoGeo/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
+      ]
+    },
+    "831067801": {
+      "repo_id": 1483163920,
+      "repo": "yankaihero/gamebub-deco16",
+      "release_id": 468836725,
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/yankaihero/gamebub-deco16/releases/tag/v1.0.0",
+      "published_at": "2026-12-04T07:48:33Z",
+      "allow_legacy": false,
+      "asset_id": 831067801,
+      "asset_name": "yank.deco16-v1.0.0.zip",
+      "asset_size": 574222,
+      "asset_sha256": "8280f91520ecb5b49246820ffebbe2fb9b5046974808e4733a242c39b328aa4a",
+      "asset_updated_at": "2026-12-04T07:48:31Z",
+      "download_url": "https://github.com/yankaihero/gamebub-deco16/releases/download/v1.0.0/yank.deco16-v1.0.0.zip",
+      "scanned_at": "2026-12-04T12:51:29Z",
+      "cores": [
+        {
+          "id": "yank.deco16",
+          "name": "Data East DECO-16",
+          "author": "MiSTer, yank",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": "2026-12-04",
+          "url": "https://github.com/yankaihero/gamebub-deco16",
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "yank.deco16",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "831905989": {
+      "repo_id": 1483417951,
+      "repo": "yankaihero/gamebub-boogiewings",
+      "release_id": 469081109,
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/yankaihero/gamebub-boogiewings/releases/tag/v1.0.0",
+      "published_at": "2026-12-04T11:40:19Z",
+      "allow_legacy": false,
+      "asset_id": 831905989,
+      "asset_name": "yank.BoogieWings_rev4.zip",
+      "asset_size": 1106488,
+      "asset_sha256": "8e27bd1ac5e41c35a1bd8c12552b23d50cd886545ed76ff1f3d9301a15e6cb6f",
+      "asset_updated_at": "2026-12-04T11:39:48Z",
+      "download_url": "https://github.com/yankaihero/gamebub-boogiewings/releases/download/v1.0.0/yank.BoogieWings_rev4.zip",
+      "scanned_at": "2026-12-04T12:51:26Z",
+      "cores": [
+        {
+          "id": "yank.BoogieWings",
+          "name": "Boogie Wings (DECO-16)",
+          "author": "rmonic79, yank",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": "2026-12-04",
+          "url": "https://github.com/yankaihero/gamebub-boogiewings",
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "yank.BoogieWings",
           "zip_layout": "<id>"
         }
       ],
