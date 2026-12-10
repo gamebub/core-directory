@@ -156,6 +156,11 @@
       "repo_id": 1483417951,
       "repo": "yankaihero/gamebub-boogiewings",
       "requested_repo": "yankaihero/gamebub-boogiewings"
+    },
+    "1490604309": {
+      "repo_id": 1490604309,
+      "repo": "Tsudakawa/Taito-Aska-Arcade-Mister-Core-for-Game-Bub",
+      "requested_repo": "Tsudakawa/Taito-Aska-Arcade-Mister-Core-for-Game-Bub"
     }
   },
   "assets": {
@@ -1489,6 +1494,41 @@
           ],
           "core_path": "yank.BoogieWings",
           "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "858176376": {
+      "repo_id": 1490604309,
+      "repo": "Tsudakawa/Taito-Aska-Arcade-Mister-Core-for-Game-Bub",
+      "release_id": 476061157,
+      "release_tag": "1.0.0",
+      "release_url": "https://github.com/Tsudakawa/Taito-Aska-Arcade-Mister-Core-for-Game-Bub/releases/tag/1.0.0",
+      "published_at": "2026-12-10T01:51:15Z",
+      "allow_legacy": false,
+      "asset_id": 858176376,
+      "asset_name": "gamebub.zip",
+      "asset_size": 1050685,
+      "asset_sha256": "bd3a58774a852b3a01310aa00c762e9840e79f3d06ef2b954226771da5dfa61b",
+      "asset_updated_at": "2026-12-10T01:49:18Z",
+      "download_url": "https://github.com/Tsudakawa/Taito-Aska-Arcade-Mister-Core-for-Game-Bub/releases/download/1.0.0/gamebub.zip",
+      "scanned_at": "2026-12-10T02:45:00Z",
+      "cores": [
+        {
+          "id": "ToadyM.TaitoAsuka",
+          "name": "Taito Asuka",
+          "author": "Mister / Toady M",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": null,
+          "url": null,
+          "license": null,
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "cores/ToadyM.TaitoAsuka",
+          "zip_layout": "cores/<id>"
         }
       ],
       "warnings": []
