@@ -80,6 +80,9 @@ repo = "Tsudakawa/Tecmo-Arcade-Classics-Game-bub-core-"
 repo = "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-"
 
 [[repos]]
+repo = "Tsudakawa/Taito-Aska-Arcade-Mister-Core-for-Game-Bub"
+
+[[repos]]
 repo = "Wenwald/gamebub-2600"
 
 [[repos]]
