@@ -326,77 +326,6 @@
       ],
       "asset_sha256": "eb30bdb21db72d7307b48553a2d45f38ff10c3276dfab4cbf4f1852481758e83"
     },
-    "626372108": {
-      "repo_id": 1402338035,
-      "repo": "danifunker/MacLC_GameBub",
-      "release_id": 408396464,
-      "release_tag": "v0.1.0",
-      "release_url": "https://github.com/danifunker/MacLC_GameBub/releases/tag/v0.1.0",
-      "published_at": "2026-10-09T22:29:00Z",
-      "allow_legacy": true,
-      "asset_id": 626372108,
-      "asset_name": "Macintosh.HD.zip",
-      "asset_size": 6639397,
-      "asset_updated_at": "2026-10-09T22:41:34Z",
-      "download_url": "https://github.com/danifunker/MacLC_GameBub/releases/download/v0.1.0/Macintosh.HD.zip",
-      "scanned_at": "2026-11-23T06:36:12Z",
-      "cores": [],
-      "warnings": [],
-      "asset_sha256": "80eca09488b1fce2fba5f2efb89c40720954d32b64f9f45a297865d70436bf48"
-    },
-    "626372227": {
-      "repo_id": 1402338035,
-      "repo": "danifunker/MacLC_GameBub",
-      "release_id": 408396464,
-      "release_tag": "v0.1.0",
-      "release_url": "https://github.com/danifunker/MacLC_GameBub/releases/tag/v0.1.0",
-      "published_at": "2026-10-09T22:29:00Z",
-      "allow_legacy": true,
-      "asset_id": 626372227,
-      "asset_name": "Empty.800K.boot.from.HD.zip",
-      "asset_size": 1356,
-      "asset_updated_at": "2026-10-09T22:41:34Z",
-      "download_url": "https://github.com/danifunker/MacLC_GameBub/releases/download/v0.1.0/Empty.800K.boot.from.HD.zip",
-      "scanned_at": "2026-11-23T06:36:12Z",
-      "cores": [],
-      "warnings": [],
-      "asset_sha256": "24ff3a7409dcb7d1b6f67cc49378bfb2fc04bd2063bc416936b3b756b5a99739"
-    },
-    "626382881": {
-      "repo_id": 1402338035,
-      "repo": "danifunker/MacLC_GameBub",
-      "release_id": 408396464,
-      "release_tag": "v0.1.0",
-      "release_url": "https://github.com/danifunker/MacLC_GameBub/releases/tag/v0.1.0",
-      "published_at": "2026-10-09T22:29:00Z",
-      "allow_legacy": true,
-      "asset_id": 626382881,
-      "asset_name": "MacLC_GameBub_20261008.zip",
-      "asset_size": 1016539,
-      "asset_updated_at": "2026-10-09T22:46:57Z",
-      "download_url": "https://github.com/danifunker/MacLC_GameBub/releases/download/v0.1.0/MacLC_GameBub_20261008.zip",
-      "scanned_at": "2026-11-23T06:36:13Z",
-      "cores": [
-        {
-          "id": "danifunker.MacLC",
-          "name": "Macintosh LC",
-          "author": "Dani Sarfati",
-          "description": null,
-          "version": "0.1.0",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-3.0-or-later",
-          "min_firmware": null,
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "core_path": "cores/danifunker.MacLC",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": [],
-      "asset_sha256": "2b4b541e8aab0a3f77e65bff11e790c85e42a038d1de10cee82df4273a586a2b"
-    },
     "747400648": {
       "repo_id": 1457723580,
       "repo": "bobbobbaobab/gamebub-mister-gba",
@@ -1529,6 +1458,41 @@
           ],
           "core_path": "jeremy.SNES",
           "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "868446256": {
+      "repo_id": 1402338035,
+      "repo": "danifunker/MacLC_GameBub",
+      "release_id": 479131556,
+      "release_tag": "v1.2.2",
+      "release_url": "https://github.com/danifunker/MacLC_GameBub/releases/tag/v1.2.2",
+      "published_at": "2026-12-12T03:40:45Z",
+      "allow_legacy": false,
+      "asset_id": 868446256,
+      "asset_name": "MacLC_GameBub_20261211.zip",
+      "asset_size": 1120820,
+      "asset_sha256": "299e131e8d6af033891520aa895cf064ef6062af8a06d4126901036444039ef6",
+      "asset_updated_at": "2026-12-12T03:40:45Z",
+      "download_url": "https://github.com/danifunker/MacLC_GameBub/releases/download/v1.2.2/MacLC_GameBub_20261211.zip",
+      "scanned_at": "2026-12-12T10:19:24Z",
+      "cores": [
+        {
+          "id": "danifunker.MacLC",
+          "name": "Macintosh LC",
+          "author": "Dani Sarfati",
+          "description": "Apple Macintosh LC (1990) with colour, sound, hard disks of any size, floppies and a CD-ROM drive with CD audio. Runs System 7 from disk images on the SD card. Needs a Mac LC ROM.",
+          "version": "1.2.2",
+          "release_date": "2026-12-11",
+          "url": "https://github.com/danifunker/MacLC_GameBub",
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "cores/danifunker.MacLC",
+          "zip_layout": "cores/<id>"
         }
       ],
       "warnings": []
