@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "legacy_release_cutoff": "2026-11-23T00:00:00Z",
   "repos": {
     "1354828824": {
@@ -190,14 +190,14 @@
       "asset_id": 592010120,
       "asset_name": "gamebub-snes-v1.0.0.zip",
       "asset_size": 938871,
+      "asset_sha256": "2d119f063a26547d116cbe2c7ecd80a32639551e736ff0a4e9ab34d02ab5aab7",
       "asset_updated_at": "2026-09-27T03:06:43Z",
       "download_url": "https://github.com/danisla/gamebub-snes/releases/download/v1.0.0/gamebub-snes-v1.0.0.zip",
-      "scanned_at": "2026-11-23T06:36:16Z",
+      "scanned_at": "2026-12-15T23:28:27Z",
       "cores": [],
       "warnings": [
         "SNES/core.json: invalid metadata.id 'SNES' (must be Author.CoreName, <=32 bytes)"
-      ],
-      "asset_sha256": "2d119f063a26547d116cbe2c7ecd80a32639551e736ff0a4e9ab34d02ab5aab7"
+      ]
     },
     "592015288": {
       "repo_id": 1389873757,
@@ -210,14 +210,14 @@
       "asset_id": 592015288,
       "asset_name": "gamebub-nes-v1.0.0.zip",
       "asset_size": 819723,
+      "asset_sha256": "b8c855e292ed72a43c413f8cb73d87698c69b427afb701d92ae5a6087fd7f1d1",
       "asset_updated_at": "2026-09-27T03:09:49Z",
       "download_url": "https://github.com/danisla/gamebub-nes/releases/download/v1.0.0/gamebub-nes-v1.0.0.zip",
-      "scanned_at": "2026-11-23T06:36:14Z",
+      "scanned_at": "2026-12-15T23:28:22Z",
       "cores": [],
       "warnings": [
         "NES/core.json: invalid metadata.id 'NES' (must be Author.CoreName, <=32 bytes)"
-      ],
-      "asset_sha256": "b8c855e292ed72a43c413f8cb73d87698c69b427afb701d92ae5a6087fd7f1d1"
+      ]
     },
     "596132207": {
       "repo_id": 1393612345,
@@ -233,7 +233,7 @@
       "asset_sha256": "3736a3ac30622d65f953d427f52ad73293f12efa5d4e3f923f350c37da0d9572",
       "asset_updated_at": "2026-09-28T18:42:03Z",
       "download_url": "https://github.com/danisla/gamebub-pico8/releases/download/v0.1.0/pico8-gamebub.zip",
-      "scanned_at": "2026-11-24T07:00:57Z",
+      "scanned_at": "2026-12-15T23:28:26Z",
       "cores": [],
       "warnings": [
         "cores/PICO-8/core.json: invalid metadata.id 'PICO-8' (must be Author.CoreName, <=32 bytes)"
@@ -253,7 +253,7 @@
       "asset_sha256": "94a98e48bc47fad6c4295666f356cc3e21d5fda565ce2c4f72f904e393a70ab2",
       "asset_updated_at": "2026-09-28T22:27:18Z",
       "download_url": "https://github.com/danisla/gamebub-pico8/releases/download/v0.2.0/pico8-gamebub.zip",
-      "scanned_at": "2026-11-24T07:00:56Z",
+      "scanned_at": "2026-12-15T23:28:25Z",
       "cores": [],
       "warnings": [
         "cores/PICO-8-Fast/core.json: invalid metadata.id 'PICO-8-Fast' (must be Author.CoreName, <=32 bytes)",
@@ -274,7 +274,7 @@
       "asset_sha256": "d185a7d0385c9c2dcb07cab5105ff57a0e832e70365f0fd9441a13c7661d4c97",
       "asset_updated_at": "2026-09-29T00:25:45Z",
       "download_url": "https://github.com/danisla/gamebub-pico8/releases/download/v0.3.0/pico8-gamebub.zip",
-      "scanned_at": "2026-11-24T07:00:56Z",
+      "scanned_at": "2026-12-15T23:28:25Z",
       "cores": [],
       "warnings": [
         "cores/PICO-8/core.json: invalid metadata.id 'PICO-8' (must be Author.CoreName, <=32 bytes)"
@@ -294,7 +294,7 @@
       "asset_sha256": "69fbf31867bfd6903a99d22d3f72fab735c0c712deb352439c77432f4ffbf3fd",
       "asset_updated_at": "2026-09-30T23:17:08Z",
       "download_url": "https://github.com/danisla/gamebub-pico8/releases/download/v0.4.0/pico8-gamebub.zip",
-      "scanned_at": "2026-11-24T07:00:56Z",
+      "scanned_at": "2026-12-15T23:28:24Z",
       "cores": [],
       "warnings": [
         "cores/PICO-8/core.json: invalid metadata.id 'PICO-8' (must be Author.CoreName, <=32 bytes)"
@@ -314,7 +314,7 @@
       "asset_sha256": "391eda0e62770af9bac1ff8365cd8ef0f50fbb60649e3ef0096388996498cb3d",
       "asset_updated_at": "2026-10-01T21:46:48Z",
       "download_url": "https://github.com/danisla/gamebub-pico8/releases/download/v0.5.0/pico8-gamebub.zip",
-      "scanned_at": "2026-11-24T07:00:56Z",
+      "scanned_at": "2026-12-15T23:28:24Z",
       "cores": [],
       "warnings": [
         "cores/PICO-8/core.json: invalid metadata.id 'PICO-8' (must be Author.CoreName, <=32 bytes)"
@@ -331,15 +331,15 @@
       "asset_id": 604471521,
       "asset_name": "pico8-gamebub.zip",
       "asset_size": 2291597,
+      "asset_sha256": "eb30bdb21db72d7307b48553a2d45f38ff10c3276dfab4cbf4f1852481758e83",
       "asset_updated_at": "2026-10-02T00:56:39Z",
       "download_url": "https://github.com/danisla/gamebub-pico8/releases/download/v0.6.0/pico8-gamebub.zip",
-      "scanned_at": "2026-11-23T06:36:15Z",
+      "scanned_at": "2026-12-15T23:28:23Z",
       "cores": [],
       "warnings": [
         "cores/PICO-8-Fast/core.json: invalid metadata.id 'PICO-8-Fast' (must be Author.CoreName, <=32 bytes)",
         "cores/PICO-8/core.json: invalid metadata.id 'PICO-8' (must be Author.CoreName, <=32 bytes)"
-      ],
-      "asset_sha256": "eb30bdb21db72d7307b48553a2d45f38ff10c3276dfab4cbf4f1852481758e83"
+      ]
     },
     "747400648": {
       "repo_id": 1457723580,
@@ -355,7 +355,7 @@
       "asset_sha256": "dbf682d1a3f453aaa675f882de706844a209bed78e13dd9272cc301a8c88b797",
       "asset_updated_at": "2026-11-14T12:19:58Z",
       "download_url": "https://github.com/bobbobbaobab/gamebub-mister-gba/releases/download/v0.1.0/gamebub-mister-gba-v0.1.0-rev4.zip",
-      "scanned_at": "2026-11-24T07:00:53Z",
+      "scanned_at": "2026-12-15T23:28:18Z",
       "cores": [],
       "warnings": [
         "cores/Game-Bub.MisterGBA/core.json: reserved author ID 'Game-Bub' in metadata.id 'Game-Bub.MisterGBA'"
@@ -375,7 +375,7 @@
       "asset_sha256": "9efdf8ecec63d37215bac4ff72b1fa12c9ee65c3c8deb981d12dbfe575058e83",
       "asset_updated_at": "2026-11-14T17:12:02Z",
       "download_url": "https://github.com/bobbobbaobab/gamebub-mister-gba/releases/download/v0.1.1/gamebub-mister-gba-v0.1.1-rev4.zip",
-      "scanned_at": "2026-11-24T07:00:52Z",
+      "scanned_at": "2026-12-15T23:28:18Z",
       "cores": [],
       "warnings": [
         "cores/Game-Bub.MisterGBA/core.json: reserved author ID 'Game-Bub' in metadata.id 'Game-Bub.MisterGBA'"
@@ -392,9 +392,10 @@
       "asset_id": 773622056,
       "asset_name": "Wenwald.2600-v1.3.0.zip",
       "asset_size": 370377,
+      "asset_sha256": "14be28120818f2de9eab13555738c0c5404e223a5f15b572902060d3be6a2ea6",
       "asset_updated_at": "2026-11-20T22:50:25Z",
       "download_url": "https://github.com/Wenwald/gamebub-2600/releases/download/v1.3.0/Wenwald.2600-v1.3.0.zip",
-      "scanned_at": "2026-11-23T06:36:23Z",
+      "scanned_at": "2026-12-15T23:28:48Z",
       "cores": [
         {
           "id": "Wenwald.2600",
@@ -409,12 +410,26 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "2600_rev4.bit",
+              "header": {
+                "design": "top_handheld;UserID=B0100004;COMPRESS=TRUE;Version=2026.1;SW_CRC=6e36e503;SW_HDR_SHA256=d520d0812f893ef58b7a93e7724576e7b1564fa6eed45e6b25202be99702ae90;GitRev=d5716d5002f2",
+                "part": "7a100tcsg324",
+                "date": "2026/11/20",
+                "time": "17:46:22",
+                "bitstream_length": 1831364,
+                "user_id": "B0100004",
+                "git_rev": "d5716d5002f2",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/Wenwald.2600",
           "zip_layout": "cores/<id>"
         }
       ],
-      "warnings": [],
-      "asset_sha256": "14be28120818f2de9eab13555738c0c5404e223a5f15b572902060d3be6a2ea6"
+      "warnings": []
     },
     "774122546": {
       "repo_id": 1457723580,
@@ -427,14 +442,14 @@
       "asset_id": 774122546,
       "asset_name": "gamebub-mister-gba-v0.1.2-rev4.zip",
       "asset_size": 849659,
+      "asset_sha256": "370e9d964cae74feb2931a6a927b3028965cf4d45503dcc1a6877990a5dcfc64",
       "asset_updated_at": "2026-11-21T02:19:22Z",
       "download_url": "https://github.com/bobbobbaobab/gamebub-mister-gba/releases/download/v0.1.2/gamebub-mister-gba-v0.1.2-rev4.zip",
-      "scanned_at": "2026-11-23T06:36:10Z",
+      "scanned_at": "2026-12-15T23:28:17Z",
       "cores": [],
       "warnings": [
         "cores/Game-Bub.MisterGBA/core.json: reserved author ID 'Game-Bub' in metadata.id 'Game-Bub.MisterGBA'"
-      ],
-      "asset_sha256": "370e9d964cae74feb2931a6a927b3028965cf4d45503dcc1a6877990a5dcfc64"
+      ]
     },
     "788641850": {
       "repo_id": 1447749838,
@@ -450,7 +465,7 @@
       "asset_sha256": "6babaae65964a54a76be8e28eb7d62dcf5109f37b5974183f746318d993318b9",
       "asset_updated_at": "2026-11-24T19:58:31Z",
       "download_url": "https://github.com/apolkosnik/3DO_GameBub/releases/download/v0.11/gamebub-3do-v0.11-29bc1d3.zip",
-      "scanned_at": "2026-11-25T02:31:55Z",
+      "scanned_at": "2026-12-15T23:28:14Z",
       "cores": [
         {
           "id": "apolkosnik.3DO",
@@ -465,6 +480,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "P3DOCore-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;UserID=B0100004;COMPRESS=TRUE;Version=2018.3",
+                "part": "7a100tcsg324",
+                "date": "2026/11/16",
+                "time": "23:09:03",
+                "bitstream_length": 2610476,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/apolkosnik.3DO",
           "zip_layout": "cores/<id>"
         }
@@ -485,7 +515,7 @@
       "asset_sha256": "07d8777885d545c1af0b696c44c252cc667c2a11934dbc9490494641813e9dbe",
       "asset_updated_at": "2026-11-25T15:56:05Z",
       "download_url": "https://github.com/florin-byte/gamebub-lynx/releases/download/v0.3.3/lynx-rev4-2026-11-25.zip",
-      "scanned_at": "2026-11-25T21:44:18Z",
+      "scanned_at": "2026-12-15T23:28:31Z",
       "cores": [
         {
           "id": "Retro-Bub.Lynx",
@@ -500,6 +530,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "lynx-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=f5615ed9;GitRev=8c7125b18d24",
+                "part": "7a100tcsg324",
+                "date": "2026/11/17",
+                "time": "08:17:20",
+                "bitstream_length": 1792688,
+                "user_id": "B0100004",
+                "git_rev": "8c7125b18d24",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/Retro-Bub.Lynx",
           "zip_layout": "cores/<id>"
         }
@@ -520,7 +565,7 @@
       "asset_sha256": "252936d3fe788fdfe72ea5443bd79d0fcf0ebab03778e8e3689869be365c1155",
       "asset_updated_at": "2026-11-28T04:46:20Z",
       "download_url": "https://github.com/alanswx/ColecoVision_GameBub/releases/download/v0.2.0/ColecoVision_GameBub_v0.2.0.zip",
-      "scanned_at": "2026-11-28T04:59:06Z",
+      "scanned_at": "2026-12-15T23:28:10Z",
       "cores": [
         {
           "id": "alanswx.ColecoVision",
@@ -535,6 +580,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "ColecoVision-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=b3c04319;GitRev=b311aaf3bdb7",
+                "part": "7a100tcsg324",
+                "date": "2026/11/27",
+                "time": "14:58:37",
+                "bitstream_length": 1711876,
+                "user_id": "B0100004",
+                "git_rev": "b311aaf3bdb7",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/alanswx.ColecoVision",
           "zip_layout": "cores/<id>"
         }
@@ -555,7 +615,7 @@
       "asset_sha256": "0a7512af80ea9cf72701fdb9d99c7ccdee553278a80467d4e2150db396b2809e",
       "asset_updated_at": "2026-11-28T15:36:45Z",
       "download_url": "https://github.com/alanswx/Universal_GameBub/releases/download/v0.3.0/Universal_GameBub_v0.3.0.zip",
-      "scanned_at": "2026-11-28T21:54:05Z",
+      "scanned_at": "2026-12-15T23:28:13Z",
       "cores": [
         {
           "id": "alanswx.Universal",
@@ -570,6 +630,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "Universal-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=3a32daef;GitRev=d76c093bf77e",
+                "part": "7a100tcsg324",
+                "date": "2026/11/27",
+                "time": "21:22:46",
+                "bitstream_length": 2778896,
+                "user_id": "B0100004",
+                "git_rev": "d76c093bf77e",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/alanswx.Universal",
           "zip_layout": "cores/<id>"
         }
@@ -590,7 +665,7 @@
       "asset_sha256": "fdd6e6536eed7b7210703073d29d5b112e670f5eb66fdd1882a0525c6c9accfd",
       "asset_updated_at": "2026-11-28T15:37:32Z",
       "download_url": "https://github.com/alanswx/MCR_GameBub/releases/download/v0.7.0/MCR_GameBub_v0.7.0.zip",
-      "scanned_at": "2026-11-28T21:54:04Z",
+      "scanned_at": "2026-12-15T23:28:11Z",
       "cores": [
         {
           "id": "alanswx.MCR",
@@ -605,6 +680,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "MCR3-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=9d3dd47c;GitRev=a4bad5f9cdd5",
+                "part": "7a100tcsg324",
+                "date": "2026/11/27",
+                "time": "21:32:34",
+                "bitstream_length": 2460780,
+                "user_id": "B0100004",
+                "git_rev": "a4bad5f9cdd5",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/alanswx.MCR",
           "zip_layout": "cores/<id>"
         }
@@ -625,7 +715,7 @@
       "asset_sha256": "dd79d522b2c92140c6a71def3f8986c18c7a6cb9876e457c772b654a3b7f79e9",
       "asset_updated_at": "2026-11-28T18:29:27Z",
       "download_url": "https://github.com/alanswx/Apple-IIgs_GameBub/releases/download/v0.2.0/AppleIIgs_GameBub_v0.2.0.zip",
-      "scanned_at": "2026-11-28T21:54:03Z",
+      "scanned_at": "2026-12-15T23:28:08Z",
       "cores": [
         {
           "id": "alanswx.AppleIIgs",
@@ -640,6 +730,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "AppleIIgs-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=0dde3519;GitRev=5882ed2b124f",
+                "part": "7a100tcsg324",
+                "date": "2026/11/28",
+                "time": "10:23:56",
+                "bitstream_length": 2723464,
+                "user_id": "B0100004",
+                "git_rev": "5882ed2b124f",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "alanswx.AppleIIgs",
           "zip_layout": "<id>"
         }
@@ -660,7 +765,7 @@
       "asset_sha256": "729db43ecdc98c879c9916f73cfe82977cac622728c2866ee12b1d2eb0e6359a",
       "asset_updated_at": "2026-11-29T15:08:24Z",
       "download_url": "https://github.com/yankaihero/gamebub-cps1/releases/download/v1.0.0/yank.CPS1-v1.0.0.zip",
-      "scanned_at": "2026-11-29T15:30:21Z",
+      "scanned_at": "2026-12-15T23:28:51Z",
       "cores": [
         {
           "id": "yank.CPS1",
@@ -675,6 +780,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "CpsCore-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2026.1;SW_CRC=f0c492b6;SW_HDR_SHA256=2aef7876059184a1ed7bcb97516d69e0a41d3969107318ef55e80871da75ed6f;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/11/29",
+                "time": "18:24:45",
+                "bitstream_length": 2148628,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "yank.CPS1",
           "zip_layout": "<id>"
         }
@@ -695,7 +815,7 @@
       "asset_sha256": "c1db39b1d3787929f53f3baa354cd31f427e6fa2e6eae8932229f30dcec56be5",
       "asset_updated_at": "2026-11-30T01:38:40Z",
       "download_url": "https://github.com/yankaihero/gamebub-cps15/releases/download/v1.0.0/yank.CPS15-v1.0.0.zip",
-      "scanned_at": "2026-11-30T03:18:26Z",
+      "scanned_at": "2026-12-15T23:28:53Z",
       "cores": [
         {
           "id": "yank.CPS15",
@@ -710,6 +830,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "CpsCore-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2026.1;SW_CRC=e6de34b1;SW_HDR_SHA256=e5e0ec143ee46d8cf852634a57bdcf4d2fb6a5496a3492e0bd302a6e115e4c6b;GitRev=49c671498aca",
+                "part": "7a100tcsg324",
+                "date": "2026/11/30",
+                "time": "09:14:18",
+                "bitstream_length": 2068800,
+                "user_id": "B0100004",
+                "git_rev": "49c671498aca",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "yank.CPS15",
           "zip_layout": "<id>"
         }
@@ -730,7 +865,7 @@
       "asset_sha256": "4be4b861fb93daa154484bfa8e98d7c642e9df2e4ad30a516035d7dc9a124d26",
       "asset_updated_at": "2026-11-30T04:35:01Z",
       "download_url": "https://github.com/Tsudakawa/Sega-System-1-game-bub-core-/releases/download/1.0.1/gamebub.zip",
-      "scanned_at": "2026-11-30T05:36:01Z",
+      "scanned_at": "2026-12-15T23:28:43Z",
       "cores": [
         {
           "id": "Toadym.SegaSys1",
@@ -745,6 +880,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "segasys1-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/11/28",
+                "time": "06:46:56",
+                "bitstream_length": 2910324,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/Toadym.SegaSys1",
           "zip_layout": "cores/<id>"
         }
@@ -765,7 +915,7 @@
       "asset_sha256": "854128f9e2ac00fd79204c475f609424384eca2c595fb183f09cb6bc12142dad",
       "asset_updated_at": "2026-11-30T05:58:54Z",
       "download_url": "https://github.com/Tsudakawa/Tecmo-Arcade-Classics-Game-bub-core-/releases/download/1.0.1/gamebub.zip",
-      "scanned_at": "2026-11-30T11:53:02Z",
+      "scanned_at": "2026-12-15T23:28:45Z",
       "cores": [
         {
           "id": "Toadym.Tecmo",
@@ -780,6 +930,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "tecmo-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/11/28",
+                "time": "13:09:04",
+                "bitstream_length": 2029128,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/Toadym.Tecmo",
           "zip_layout": "cores/<id>"
         }
@@ -800,7 +965,7 @@
       "asset_sha256": "000d4751fb0e167cda5cf797bc7516a062f730d8b1e527897eb2d529f8b894ec",
       "asset_updated_at": "2026-11-30T06:30:18Z",
       "download_url": "https://github.com/elipsitz/n64-gamebub/releases/download/v0.3.0/elipsitz.N64-v0.3.0.zip",
-      "scanned_at": "2026-11-30T11:52:57Z",
+      "scanned_at": "2026-12-15T23:28:28Z",
       "cores": [
         {
           "id": "elipsitz.N64",
@@ -815,6 +980,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "N64Core-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2023.2;GitRev=3658218838f0",
+                "part": "7a100tcsg324",
+                "date": "2026/11/23",
+                "time": "17:20:57",
+                "bitstream_length": 2664828,
+                "user_id": "B0100004",
+                "git_rev": "3658218838f0",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "elipsitz.N64",
           "zip_layout": "<id>"
         }
@@ -835,7 +1015,7 @@
       "asset_sha256": "a0617af9351b051ad2c8ba354bcb0c590a4acfb593674ed2542431f475f01050",
       "asset_updated_at": "2026-11-30T11:49:31Z",
       "download_url": "https://github.com/yankaihero/gamebub-cps2/releases/download/v1.0.0/yank.CPS2_gamebub_rev4.zip",
-      "scanned_at": "2026-11-30T12:34:05Z",
+      "scanned_at": "2026-12-15T23:28:55Z",
       "cores": [
         {
           "id": "yank.CPS2",
@@ -850,6 +1030,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "CpsCore-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2026.1;SW_CRC=924b101a;SW_HDR_SHA256=19aa7eeb8776d66943698171c339a8cfc721ef65b5f994b1d2b3ab6f87295d50;GitRev=ec0b35122d49",
+                "part": "7a100tcsg324",
+                "date": "2026/11/30",
+                "time": "19:22:05",
+                "bitstream_length": 2309956,
+                "user_id": "B0100004",
+                "git_rev": "ec0b35122d49",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "yank.CPS2",
           "zip_layout": "<id>"
         }
@@ -870,7 +1065,7 @@
       "asset_sha256": "848fff7234fa3ea4e4b9f357260605f164fc7181ebee80420898febef26b754e",
       "asset_updated_at": "2026-12-01T03:51:36Z",
       "download_url": "https://github.com/yankaihero/gamebub-mvs/releases/download/v1.0.0/yank.NeoGeo-v1.0.0.zip",
-      "scanned_at": "2026-12-01T04:20:10Z",
+      "scanned_at": "2026-12-15T23:29:00Z",
       "cores": [
         {
           "id": "yank.NeoGeo",
@@ -885,6 +1080,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "MvsCore-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2026.1;SW_CRC=3c23d895;SW_HDR_SHA256=5f4c3dbd9b79598dda0da0190140a2d4fdcb1000f2b6174b43bd91c3d0eebf34;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/01",
+                "time": "10:56:39",
+                "bitstream_length": 2828060,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "yank.NeoGeo",
           "zip_layout": "<id>"
         }
@@ -905,7 +1115,7 @@
       "asset_sha256": "3b21ca3679d112d585ecaa970d0b78dea7448ddfb180326f8416c9a60356ae6b",
       "asset_updated_at": "2026-12-01T06:52:36Z",
       "download_url": "https://github.com/Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-/releases/download/1.0.1/gamebub.zip",
-      "scanned_at": "2026-12-01T19:29:34Z",
+      "scanned_at": "2026-12-15T23:28:47Z",
       "cores": [
         {
           "id": "Toadym.wonderswan",
@@ -920,6 +1130,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "wonderswan_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/11/30",
+                "time": "21:37:17",
+                "bitstream_length": 2233952,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/Toadym.wonderswan",
           "zip_layout": "cores/<id>"
         }
@@ -940,7 +1165,7 @@
       "asset_sha256": "e68c0850102787becd10080c76cd379892e422e903b76f46f6eefa8d8fc10f90",
       "asset_updated_at": "2026-12-02T03:30:02Z",
       "download_url": "https://github.com/yankaihero/gamebub-m72/releases/download/v1.0.0/gamebub-m72-v1.0.0-gamebub_rev4.zip",
-      "scanned_at": "2026-12-02T04:31:05Z",
+      "scanned_at": "2026-12-15T23:28:57Z",
       "cores": [
         {
           "id": "yank.m72",
@@ -955,6 +1180,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "M72Core-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2026.1;SW_CRC=2c5522e7;SW_HDR_SHA256=344c19d77b019437cfd074a9d7c3ff1636f29c2809b8dae2a1fc0a9b22151f8b;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/02",
+                "time": "10:45:34",
+                "bitstream_length": 2770900,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "yank.m72",
           "zip_layout": "<id>"
         }
@@ -975,7 +1215,7 @@
       "asset_sha256": "3efd479a111fbe960803c268e8c9259ea8a587c38f0881c92a842318aee24e01",
       "asset_updated_at": "2026-12-02T11:38:32Z",
       "download_url": "https://github.com/yankaihero/gamebub-m92/releases/download/v1.0.0/yank.m92-gamebub-v1.0.0.zip",
-      "scanned_at": "2026-12-02T13:53:58Z",
+      "scanned_at": "2026-12-15T23:28:58Z",
       "cores": [
         {
           "id": "yank.m92",
@@ -990,6 +1230,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "M92Core-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2026.1;SW_CRC=0528b7a4;SW_HDR_SHA256=c1687a772650fc7a9408acaeb0c58442370b77e58993d9bc34c8cdd9ce159699",
+                "part": "7a100tcsg324",
+                "date": "2026/12/02",
+                "time": "17:39:17",
+                "bitstream_length": 2651668,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "yank.m92",
           "zip_layout": "<id>"
         }
@@ -1010,7 +1265,7 @@
       "asset_sha256": "c4a42c705e875005d81ce0186c2bf9da9eef93f98ce47f9542968d5d7c607413",
       "asset_updated_at": "2026-12-03T07:30:51Z",
       "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.2/PcEngine_Gamebub.zip",
-      "scanned_at": "2026-12-03T18:13:55Z",
+      "scanned_at": "2026-12-15T23:28:42Z",
       "cores": [
         {
           "id": "ToadyM.PcEngine",
@@ -1025,6 +1280,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "PcEngine.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/01",
+                "time": "08:57:26",
+                "bitstream_length": 2444780,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/ToadyM.PcEngine",
           "zip_layout": "cores/<id>"
         }
@@ -1045,7 +1315,7 @@
       "asset_sha256": "7e915b922c80948f7df1bc542761a8da36068d3baae43f7363065882cab323df",
       "asset_updated_at": "2026-12-03T07:30:55Z",
       "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.2/PcEngineCD_Gamebub.zip",
-      "scanned_at": "2026-12-03T18:13:55Z",
+      "scanned_at": "2026-12-15T23:28:41Z",
       "cores": [
         {
           "id": "ToadyM.PcEngineCD",
@@ -1060,6 +1330,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "PcEngineCD.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/02",
+                "time": "12:54:00",
+                "bitstream_length": 2665712,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/ToadyM.PcEngineCD",
           "zip_layout": "cores/<id>"
         }
@@ -1080,7 +1365,7 @@
       "asset_sha256": "38591fe8d247897c655a0f3de64e0ab36da62265457ef71d31bc663991885369",
       "asset_updated_at": "2026-12-03T11:49:49Z",
       "download_url": "https://github.com/yankaihero/gamebub-cps1/releases/download/v1.1.0/yank.cps1_v1.1.0.zip",
-      "scanned_at": "2026-12-03T18:14:00Z",
+      "scanned_at": "2026-12-15T23:28:51Z",
       "cores": [],
       "warnings": [
         "yank.CPS1/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
@@ -1100,7 +1385,7 @@
       "asset_sha256": "375aa9a6c094b85c49d4a9703248c00c0bdbed739195b3e808bc5c74dedb2189",
       "asset_updated_at": "2026-12-03T12:04:32Z",
       "download_url": "https://github.com/yankaihero/gamebub-cps15/releases/download/v1.1.0/yank.cps15_v1.1.0.zip",
-      "scanned_at": "2026-12-03T18:14:01Z",
+      "scanned_at": "2026-12-15T23:28:53Z",
       "cores": [],
       "warnings": [
         "yank.CPS15/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
@@ -1120,7 +1405,7 @@
       "asset_sha256": "74c7cac12dcc06a4486a2f54efc259374904333a42adfcaaf5674f02347a4d6c",
       "asset_updated_at": "2026-12-03T12:21:21Z",
       "download_url": "https://github.com/yankaihero/gamebub-cps2/releases/download/v1.1.0/yank.cps2_v1.1.0.zip",
-      "scanned_at": "2026-12-03T18:14:02Z",
+      "scanned_at": "2026-12-15T23:28:54Z",
       "cores": [],
       "warnings": [
         "yank.CPS2/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
@@ -1140,7 +1425,7 @@
       "asset_sha256": "e4bc07d7cf76eb6182a942a331d66bf52227654133aff7c213517e9d0794d306",
       "asset_updated_at": "2026-12-04T02:31:38Z",
       "download_url": "https://github.com/yankaihero/gamebub-mvs/releases/download/v1.1.0/yank.NeoGeo_v1.1.0.zip",
-      "scanned_at": "2026-12-04T09:45:18Z",
+      "scanned_at": "2026-12-15T23:29:00Z",
       "cores": [],
       "warnings": [
         "yank.NeoGeo/core.json: unknown metadata key(s): 'min_firmware' (min_firmware belongs at the top level)"
@@ -1160,7 +1445,7 @@
       "asset_sha256": "8280f91520ecb5b49246820ffebbe2fb9b5046974808e4733a242c39b328aa4a",
       "asset_updated_at": "2026-12-04T07:48:31Z",
       "download_url": "https://github.com/yankaihero/gamebub-deco16/releases/download/v1.0.0/yank.deco16-v1.0.0.zip",
-      "scanned_at": "2026-12-04T12:51:29Z",
+      "scanned_at": "2026-12-15T23:28:56Z",
       "cores": [
         {
           "id": "yank.deco16",
@@ -1175,6 +1460,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "Deco16Core-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2026.1;SW_CRC=261585c1;SW_HDR_SHA256=ba691dda7071985635a7cf0884304eeefb889223e2fa472bdff34408d1079474;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/04",
+                "time": "14:56:27",
+                "bitstream_length": 2423220,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "yank.deco16",
           "zip_layout": "<id>"
         }
@@ -1195,7 +1495,7 @@
       "asset_sha256": "8e27bd1ac5e41c35a1bd8c12552b23d50cd886545ed76ff1f3d9301a15e6cb6f",
       "asset_updated_at": "2026-12-04T11:39:48Z",
       "download_url": "https://github.com/yankaihero/gamebub-boogiewings/releases/download/v1.0.0/yank.BoogieWings_rev4.zip",
-      "scanned_at": "2026-12-04T12:51:26Z",
+      "scanned_at": "2026-12-15T23:28:50Z",
       "cores": [
         {
           "id": "yank.BoogieWings",
@@ -1210,6 +1510,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "boogiewings_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2026.1;SW_CRC=cf5687fa;SW_HDR_SHA256=e6df51bb01f5a607e0f4fc5ca2c2ad65497e5ed1a3808e862b5b7968cbd3eef0;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/04",
+                "time": "19:11:00",
+                "bitstream_length": 3087116,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "yank.BoogieWings",
           "zip_layout": "<id>"
         }
@@ -1230,7 +1545,7 @@
       "asset_sha256": "bd3a58774a852b3a01310aa00c762e9840e79f3d06ef2b954226771da5dfa61b",
       "asset_updated_at": "2026-12-10T01:49:18Z",
       "download_url": "https://github.com/Tsudakawa/Taito-Aska-Arcade-Mister-Core-for-Game-Bub/releases/download/1.0.0/gamebub.zip",
-      "scanned_at": "2026-12-10T02:45:00Z",
+      "scanned_at": "2026-12-15T23:28:44Z",
       "cores": [
         {
           "id": "ToadyM.TaitoAsuka",
@@ -1245,6 +1560,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "asuka_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/09",
+                "time": "13:54:35",
+                "bitstream_length": 2934172,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/ToadyM.TaitoAsuka",
           "zip_layout": "cores/<id>"
         }
@@ -1265,7 +1595,7 @@
       "asset_sha256": "299e131e8d6af033891520aa895cf064ef6062af8a06d4126901036444039ef6",
       "asset_updated_at": "2026-12-12T03:40:45Z",
       "download_url": "https://github.com/danifunker/MacLC_GameBub/releases/download/v1.2.2/MacLC_GameBub_20261211.zip",
-      "scanned_at": "2026-12-12T10:19:24Z",
+      "scanned_at": "2026-12-15T23:28:21Z",
       "cores": [
         {
           "id": "danifunker.MacLC",
@@ -1280,6 +1610,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "MacLC-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=44b1ea15;FwHash=412d0c65d125",
+                "part": "7a100tcsg324",
+                "date": "2026/12/11",
+                "time": "21:38:46",
+                "bitstream_length": 2808388,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": "412d0c65d125"
+              }
+            }
+          },
           "core_path": "cores/danifunker.MacLC",
           "zip_layout": "cores/<id>"
         }
@@ -1300,7 +1645,7 @@
       "asset_sha256": "15e8602312a1f7c777102a9454d2619fd17f33d61b8c2424804234f020388f61",
       "asset_updated_at": "2026-12-12T06:17:15Z",
       "download_url": "https://github.com/maturin44/Gamebub-MegaDrive-Core/releases/download/v0.1.0/Maturin44.MegaDrive-rev4.zip",
-      "scanned_at": "2026-12-12T20:36:20Z",
+      "scanned_at": "2026-12-15T23:28:35Z",
       "cores": [
         {
           "id": "Maturin44.MegaDrive",
@@ -1315,6 +1660,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "megadrive_rev4.bit",
+              "header": {
+                "design": "top_handheld.frames;Generator=xc7frames2bit;UserID=B0100004;GitRev=b7c71a82522c;FwHash=412d0c65d125",
+                "part": "xc7a100tcsg324-1",
+                "date": "2026/12/12",
+                "time": "05:57:05",
+                "bitstream_length": 3825788,
+                "user_id": "B0100004",
+                "git_rev": "b7c71a82522c",
+                "fw_hash": "412d0c65d125"
+              }
+            }
+          },
           "core_path": "cores/Maturin44.MegaDrive",
           "zip_layout": "cores/<id>"
         }
@@ -1335,7 +1695,7 @@
       "asset_sha256": "d91aabd1e2ce7da47010f3b2291a9bae9f650fa5dffd5e6748dc4afb18749a4b",
       "asset_updated_at": "2026-12-12T19:32:10Z",
       "download_url": "https://github.com/florin-byte/gamebub-gg/releases/download/v0.5.5/gamegear-rev4-2026-12-12.zip",
-      "scanned_at": "2026-12-12T20:36:16Z",
+      "scanned_at": "2026-12-15T23:28:30Z",
       "cores": [
         {
           "id": "Retro-Bub.GG",
@@ -1350,42 +1710,22 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "gg-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=0a2ad0f6;GitRev=35a7c95e1450",
+                "part": "7a100tcsg324",
+                "date": "2026/12/11",
+                "time": "22:41:34",
+                "bitstream_length": 2067064,
+                "user_id": "B0100004",
+                "git_rev": "35a7c95e1450",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/Retro-Bub.GG",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
-    "871516632": {
-      "repo_id": 1472209201,
-      "repo": "florin-byte/gamebub-saturn",
-      "release_id": 479775883,
-      "release_tag": "v0.5.0",
-      "release_url": "https://github.com/florin-byte/gamebub-saturn/releases/tag/v0.5.0",
-      "published_at": "2026-12-12T19:40:02Z",
-      "allow_legacy": false,
-      "asset_id": 871516632,
-      "asset_name": "saturn-rev4-2026-12-12.zip",
-      "asset_size": 1741861,
-      "asset_sha256": "a5232449697d51767299c6586c163e9d7fe21d755f015b427e700237faccf2aa",
-      "asset_updated_at": "2026-12-12T19:39:57Z",
-      "download_url": "https://github.com/florin-byte/gamebub-saturn/releases/download/v0.5.0/saturn-rev4-2026-12-12.zip",
-      "scanned_at": "2026-12-12T20:36:18Z",
-      "cores": [
-        {
-          "id": "Retro-Bub.Saturn",
-          "name": "Sega Saturn",
-          "author": "MiSTer, Florin",
-          "description": "MiSTer Sega Saturn port for rev4: CD games from one bin with its cue, audio tracks, backup memory saves",
-          "version": "0.5.0",
-          "release_date": "2026-12-12",
-          "url": null,
-          "license": null,
-          "min_firmware": "1.0.3",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "core_path": "cores/Retro-Bub.Saturn",
           "zip_layout": "cores/<id>"
         }
       ],
@@ -1405,7 +1745,7 @@
       "asset_sha256": "1956b62f52bb4dbbc04c2a6a27cafa2e5861f76c7bce6d3f3594a73af1a0edfe",
       "asset_updated_at": "2026-12-12T23:10:02Z",
       "download_url": "https://github.com/neutralinsomniac/gamebub/releases/download/0.2.7/jeremy.SNES-0.2.7.zip",
-      "scanned_at": "2026-12-13T02:23:05Z",
+      "scanned_at": "2026-12-15T23:28:37Z",
       "cores": [
         {
           "id": "jeremy.SNES",
@@ -1420,6 +1760,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "snes_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.1;SW_CRC=041d17bc;GitRev=9fdf0935a653",
+                "part": "7a100tcsg324",
+                "date": "2026/12/12",
+                "time": "17:53:35",
+                "bitstream_length": 3290052,
+                "user_id": "B0100004",
+                "git_rev": "9fdf0935a653",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "jeremy.SNES",
           "zip_layout": "<id>"
         }
@@ -1440,7 +1795,7 @@
       "asset_sha256": "701efc30f8ab0c6e7d80f1359d6ae300b9d4498e2cca964b53c70e24c53a759b",
       "asset_updated_at": "2026-12-12T23:10:02Z",
       "download_url": "https://github.com/neutralinsomniac/gamebub/releases/download/0.2.7/jeremy.PSX-0.2.7.zip",
-      "scanned_at": "2026-12-13T02:23:05Z",
+      "scanned_at": "2026-12-15T23:28:37Z",
       "cores": [
         {
           "id": "jeremy.PSX",
@@ -1455,6 +1810,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "psx_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.1;SW_CRC=06beb026;GitRev=f1039507b853",
+                "part": "7a100tcsg324",
+                "date": "2026/11/28",
+                "time": "15:11:24",
+                "bitstream_length": 3130220,
+                "user_id": "B0100004",
+                "git_rev": "f1039507b853",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "jeremy.PSX",
           "zip_layout": "<id>"
         }
@@ -1475,7 +1845,7 @@
       "asset_sha256": "5094861faf06d9deda37cd256b082afd676a3040ac436c962fff58cac8f56bee",
       "asset_updated_at": "2026-12-12T23:10:02Z",
       "download_url": "https://github.com/neutralinsomniac/gamebub/releases/download/0.2.7/jeremy.NES-0.2.7.zip",
-      "scanned_at": "2026-12-13T02:23:05Z",
+      "scanned_at": "2026-12-15T23:28:36Z",
       "cores": [
         {
           "id": "jeremy.NES",
@@ -1490,6 +1860,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "nes_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.1;SW_CRC=0fc794dd;GitRev=ba4cdb032175",
+                "part": "7a100tcsg324",
+                "date": "2026/12/10",
+                "time": "23:06:53",
+                "bitstream_length": 2915072,
+                "user_id": "B0100004",
+                "git_rev": "ba4cdb032175",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "jeremy.NES",
           "zip_layout": "<id>"
         }
@@ -1510,7 +1895,7 @@
       "asset_sha256": "cc3e417c6459dc4ae804f01890b9bde6695a0d382e1a7f755edc1c3b5f728b5a",
       "asset_updated_at": "2026-12-13T12:48:30Z",
       "download_url": "https://github.com/soiaf/WavPack-FPGA/releases/download/v1.0.0/soiaf.WavPack.zip",
-      "scanned_at": "2026-12-13T15:20:18Z",
+      "scanned_at": "2026-12-15T23:28:38Z",
       "cores": [
         {
           "id": "soiaf.WavPack",
@@ -1525,6 +1910,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "wavpack.bit",
+              "header": {
+                "design": "top_handheld;UserID=B0100004;COMPRESS=TRUE;Version=2025.2;SW_CRC=cf660de4;GitRev=1c75d467e827",
+                "part": "7a100tcsg324",
+                "date": "2026/12/09",
+                "time": "12:35:42",
+                "bitstream_length": 3098424,
+                "user_id": "B0100004",
+                "git_rev": "1c75d467e827",
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "soiaf.WavPack",
           "zip_layout": "<id>"
         }
@@ -1545,7 +1945,7 @@
       "asset_sha256": "037fb71b356d48983db6843e782bbac1c5040dd0792d65f076ec6ae17dbe7db4",
       "asset_updated_at": "2026-12-13T17:46:52Z",
       "download_url": "https://github.com/apolkosnik/Minimig_GameBub/releases/download/v0.11.2/gamebub-minimig-v0.11.2-713196a.zip",
-      "scanned_at": "2026-12-14T06:48:58Z",
+      "scanned_at": "2026-12-15T23:28:16Z",
       "cores": [
         {
           "id": "apolkosnik.Minimig",
@@ -1560,6 +1960,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "MinimigCore-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;UserID=B0100004;COMPRESS=TRUE;Version=2018.3",
+                "part": "7a100tcsg324",
+                "date": "2026/12/13",
+                "time": "10:54:24",
+                "bitstream_length": 2925976,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/apolkosnik.Minimig",
           "zip_layout": "cores/<id>"
         },
@@ -1576,6 +1991,21 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "MinimigCore-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;UserID=B0100004;COMPRESS=TRUE;Version=2018.3",
+                "part": "7a100tcsg324",
+                "date": "2026/12/13",
+                "time": "10:55:50",
+                "bitstream_length": 2995408,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/apolkosnik.Minimig040",
           "zip_layout": "cores/<id>"
         }
@@ -1596,7 +2026,7 @@
       "asset_sha256": "e11709bfd49370eaf6a25146806198a4905d20b7f98fa418ff91b818804deaeb",
       "asset_updated_at": "2026-12-14T07:17:51Z",
       "download_url": "https://github.com/Tsudakawa/Neo-Geo-Pocket-Color/releases/download/1.0.0/NGPC_GAMEBUB.zip",
-      "scanned_at": "2026-12-14T09:03:29Z",
+      "scanned_at": "2026-12-15T23:28:40Z",
       "cores": [
         {
           "id": "Toadym.NGPC",
@@ -1611,7 +2041,72 @@
           "targets": [
             "gamebub_rev4"
           ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "ngpc_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/13",
+                "time": "21:13:14",
+                "bitstream_length": 2295324,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
           "core_path": "cores/Toadym.NGPC",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "884785438": {
+      "repo_id": 1472209201,
+      "repo": "florin-byte/gamebub-saturn",
+      "release_id": 483115986,
+      "release_tag": "v0.5.1",
+      "release_url": "https://github.com/florin-byte/gamebub-saturn/releases/tag/v0.5.1",
+      "published_at": "2026-12-15T11:27:43Z",
+      "allow_legacy": false,
+      "asset_id": 884785438,
+      "asset_name": "saturn-rev4-2026-12-12.zip",
+      "asset_size": 1741861,
+      "asset_sha256": "a5232449697d51767299c6586c163e9d7fe21d755f015b427e700237faccf2aa",
+      "asset_updated_at": "2026-12-15T11:27:37Z",
+      "download_url": "https://github.com/florin-byte/gamebub-saturn/releases/download/v0.5.1/saturn-rev4-2026-12-12.zip",
+      "scanned_at": "2026-12-15T23:28:33Z",
+      "cores": [
+        {
+          "id": "Retro-Bub.Saturn",
+          "name": "Sega Saturn",
+          "author": "MiSTer, Florin",
+          "description": "MiSTer Sega Saturn port for rev4: CD games from one bin with its cue, audio tracks, backup memory saves",
+          "version": "0.5.0",
+          "release_date": "2026-12-12",
+          "url": null,
+          "license": null,
+          "min_firmware": "1.0.3",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "saturn-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=3b9f25df",
+                "part": "7a100tcsg324",
+                "date": "2026/12/11",
+                "time": "22:33:54",
+                "bitstream_length": 3261336,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/Retro-Bub.Saturn",
           "zip_layout": "cores/<id>"
         }
       ],
