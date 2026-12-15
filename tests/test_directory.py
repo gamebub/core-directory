@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import io
 import json
+import struct
 import sys
 import tempfile
 import unittest
@@ -22,6 +23,26 @@ def make_zip(files: dict[str, bytes | str]) -> bytes:
         for name, content in files.items():
             zf.writestr(name, content.encode("utf-8") if isinstance(content, str) else content)
     return buf.getvalue()
+
+
+def make_bitstream(
+    design: str = "top_handheld;UserID=B0100004;GitRev=abc123def456;FwHash=412d0c65d125",
+    *,
+    part: str = "7a100tcsg324",
+    date: str = "2026/12/12",
+    time: str = "05:57:05",
+    payload_len: int = 128,
+) -> bytes:
+    buf = bytearray(sync.XILINX_BIT_SYNC)
+    for tag, value in (("a", design), ("b", part), ("c", date), ("d", time)):
+        encoded = value.encode("utf-8") + b"\x00"
+        buf.extend(tag.encode("ascii"))
+        buf.extend(struct.pack(">H", len(encoded)))
+        buf.extend(encoded)
+    buf.extend(b"e")
+    buf.extend(struct.pack(">I", payload_len))
+    buf.extend(b"\xff" * payload_len)
+    return bytes(buf)
 
 
 def core_json(
@@ -224,3 +245,113 @@ class TestCoreDirectory(unittest.TestCase):
             self.assertIn("Rev4 &lt;script&gt;", html)
             self.assertNotIn("Rev4 <script>", html)
             self.assertNotIn("Dev.Rev2Only", html)
+
+    def test_bitstream_header_stored_in_cache_not_exposed(self):
+        rev4_bit = make_bitstream(
+            "top_handheld;COMPRESS=TRUE;UserID=B0100004;GitRev=;FwHash=412d0c65d125",
+            date="2026/12/12",
+            time="05:57:05",
+            payload_len=4096,
+        )
+        rev2_bit = make_bitstream(
+            "top_handheld;UserID=B0100002;Version=2025.2",
+            date="2026/12/11",
+            time="22:35:08",
+            payload_len=2048,
+        )
+        multi_core_json = json.dumps(
+            {
+                "metadata": {"id": "Dev.Multi", "name": "Multi", "author": "Dev", "version": "1.0.0"},
+                "min_firmware": "1.1.0",
+                "bitstreams": [
+                    {"target": "gamebub_rev4", "filename": "rev4.bit"},
+                    {"target": "gamebub_rev2", "filename": "rev2.bit"},
+                ],
+            }
+        )
+        zb = make_zip(
+            {
+                "cores/Dev.Multi/core.json": multi_core_json,
+                "cores/Dev.Multi/rev4.bit": rev4_bit,
+                "cores/Dev.Multi/rev2.bit": rev2_bit,
+            }
+        )
+        cores, warnings = sync.inspect_zip_bytes(zb, allow_legacy=False)
+        self.assertEqual(warnings, [])
+        self.assertEqual(len(cores), 1)
+        bs = cores[0]["bitstreams"]
+        self.assertEqual(
+            bs["gamebub_rev4"],
+            {
+                "filename": "rev4.bit",
+                "header": {
+                    "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;GitRev=;FwHash=412d0c65d125",
+                    "part": "7a100tcsg324",
+                    "date": "2026/12/12",
+                    "time": "05:57:05",
+                    "bitstream_length": 4096,
+                    "user_id": "B0100004",
+                    "git_rev": None,
+                    "fw_hash": "412d0c65d125",
+                },
+            },
+        )
+        self.assertEqual(
+            bs["gamebub_rev2"],
+            {
+                "filename": "rev2.bit",
+                "header": {
+                    "design": "top_handheld;UserID=B0100002;Version=2025.2",
+                    "part": "7a100tcsg324",
+                    "date": "2026/12/11",
+                    "time": "22:35:08",
+                    "bitstream_length": 2048,
+                    "user_id": "B0100002",
+                    "git_rev": None,
+                    "fw_hash": None,
+                },
+            },
+        )
+
+        # Dummy/non-Xilinx .bit still succeeds with header=None
+        dummy_zb = make_zip({"cores/Dev.Sample/core.json": core_json(), "cores/Dev.Sample/top.bit": b"\x00"})
+        dummy_cores, dummy_warnings = sync.inspect_zip_bytes(dummy_zb, allow_legacy=False)
+        self.assertEqual(dummy_warnings, [])
+        self.assertEqual(dummy_cores[0]["bitstreams"], {"gamebub_rev4": {"filename": "top.bit", "header": None}})
+
+        # Build site and ensure bitstream header data is not exposed in API or HTML
+        cache = {
+            "schema_version": sync.CACHE_SCHEMA_VERSION,
+            "repos": {"1": {"repo_id": 1, "repo": "owner/multi", "requested_repo": "owner/multi"}},
+            "assets": {
+                "10": {
+                    "repo_id": 1,
+                    "repo": "owner/multi",
+                    "release_id": 100,
+                    "release_tag": "v1.0.0",
+                    "release_url": "https://github.com/owner/multi/releases/tag/v1.0.0",
+                    "published_at": "2026-12-12T00:00:00Z",
+                    "asset_id": 10,
+                    "asset_name": "multi.zip",
+                    "asset_size": len(zb),
+                    "asset_sha256": hashlib.sha256(zb).hexdigest(),
+                    "asset_updated_at": "2026-12-12T00:00:00Z",
+                    "download_url": "https://github.com/owner/multi/releases/download/v1.0.0/multi.zip",
+                    "cores": cores,
+                }
+            },
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            repos_file = tmp_path / "repos.toml"
+            cache_file = tmp_path / "cache.json"
+            site_dir = tmp_path / "site"
+            repos_file.write_text('[[repos]]\nrepo = "owner/multi"\n', encoding="utf-8")
+            cache_file.write_text(json.dumps(cache), encoding="utf-8")
+
+            build.build_site(repos_file, cache_file, ROOT / "web", site_dir, ROOT / "config.toml")
+            api_raw = (site_dir / "cores.json").read_text(encoding="utf-8")
+            html_raw = (site_dir / "index.html").read_text(encoding="utf-8")
+            for forbidden in ("bitstreams", "fw_hash", "412d0c65d125", "B0100004", "top_handheld"):
+                self.assertNotIn(forbidden, api_raw)
+                self.assertNotIn(forbidden, html_raw)
