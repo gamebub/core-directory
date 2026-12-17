@@ -1251,106 +1251,6 @@
       ],
       "warnings": []
     },
-    "826078280": {
-      "repo_id": 1429210524,
-      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
-      "release_id": 467389784,
-      "release_tag": "1.0.2",
-      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.2",
-      "published_at": "2026-12-03T07:41:48Z",
-      "allow_legacy": false,
-      "asset_id": 826078280,
-      "asset_name": "PcEngine_Gamebub.zip",
-      "asset_size": 657389,
-      "asset_sha256": "c4a42c705e875005d81ce0186c2bf9da9eef93f98ce47f9542968d5d7c607413",
-      "asset_updated_at": "2026-12-03T07:30:51Z",
-      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.2/PcEngine_Gamebub.zip",
-      "scanned_at": "2026-12-15T23:28:42Z",
-      "cores": [
-        {
-          "id": "ToadyM.PcEngine",
-          "name": "PC Engine",
-          "author": "MiSTer / Toady M",
-          "description": null,
-          "version": "1.0.2-sgx",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-2.0",
-          "min_firmware": "1.1.0-beta.4",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "bitstreams": {
-            "gamebub_rev4": {
-              "filename": "PcEngine.bit",
-              "header": {
-                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
-                "part": "7a100tcsg324",
-                "date": "2026/12/01",
-                "time": "08:57:26",
-                "bitstream_length": 2444780,
-                "user_id": "B0100004",
-                "git_rev": null,
-                "fw_hash": null
-              }
-            }
-          },
-          "core_path": "cores/ToadyM.PcEngine",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
-    "826078514": {
-      "repo_id": 1429210524,
-      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
-      "release_id": 467389784,
-      "release_tag": "1.0.2",
-      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.2",
-      "published_at": "2026-12-03T07:41:48Z",
-      "allow_legacy": false,
-      "asset_id": 826078514,
-      "asset_name": "PcEngineCD_Gamebub.zip",
-      "asset_size": 727788,
-      "asset_sha256": "7e915b922c80948f7df1bc542761a8da36068d3baae43f7363065882cab323df",
-      "asset_updated_at": "2026-12-03T07:30:55Z",
-      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.2/PcEngineCD_Gamebub.zip",
-      "scanned_at": "2026-12-15T23:28:41Z",
-      "cores": [
-        {
-          "id": "ToadyM.PcEngineCD",
-          "name": "PC Engine CD",
-          "author": "MiSTer / Toady M",
-          "description": null,
-          "version": "1.0.2",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-2.0",
-          "min_firmware": "1.1.0-beta.4",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "bitstreams": {
-            "gamebub_rev4": {
-              "filename": "PcEngineCD.bit",
-              "header": {
-                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
-                "part": "7a100tcsg324",
-                "date": "2026/12/02",
-                "time": "12:54:00",
-                "bitstream_length": 2665712,
-                "user_id": "B0100004",
-                "git_rev": null,
-                "fw_hash": null
-              }
-            }
-          },
-          "core_path": "cores/ToadyM.PcEngineCD",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
     "826961078": {
       "repo_id": 1476576894,
       "repo": "yankaihero/gamebub-cps1",
@@ -2157,6 +2057,106 @@
             }
           },
           "core_path": "cores/Retro-Bub.Saturn",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "897734176": {
+      "repo_id": 1429210524,
+      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
+      "release_id": 484431327,
+      "release_tag": "1.0.3",
+      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.3",
+      "published_at": "2026-12-17T20:48:51Z",
+      "allow_legacy": false,
+      "asset_id": 897734176,
+      "asset_name": "PcEngine_Gamebub.zip",
+      "asset_size": 659183,
+      "asset_sha256": "3fede0391692073cfeff554bd68422b4ff9c90c502737edbb853ff5cbfcf0343",
+      "asset_updated_at": "2026-12-17T20:40:08Z",
+      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.3/PcEngine_Gamebub.zip",
+      "scanned_at": "2026-12-17T23:39:24Z",
+      "cores": [
+        {
+          "id": "ToadyM.PcEngine",
+          "name": "PC Engine",
+          "author": "MiSTer / Toady M",
+          "description": null,
+          "version": "1.0.3-sgx",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-2.0",
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "PcEngine.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/17",
+                "time": "12:04:28",
+                "bitstream_length": 2476868,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/ToadyM.PcEngine",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "897751020": {
+      "repo_id": 1429210524,
+      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
+      "release_id": 484431327,
+      "release_tag": "1.0.3",
+      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.3",
+      "published_at": "2026-12-17T20:48:51Z",
+      "allow_legacy": false,
+      "asset_id": 897751020,
+      "asset_name": "PcEngineCD_Gamebub.zip",
+      "asset_size": 692009,
+      "asset_sha256": "91f50a017e83bc58c5e0a1375cd1919c5592598d5b7487bb79d8057d6be9a4ba",
+      "asset_updated_at": "2026-12-17T20:44:12Z",
+      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.3/PcEngineCD_Gamebub.zip",
+      "scanned_at": "2026-12-17T23:39:24Z",
+      "cores": [
+        {
+          "id": "ToadyM.PcEngineCD",
+          "name": "PC Engine CD",
+          "author": "MiSTer / Toady M",
+          "description": null,
+          "version": "1.0.3",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-2.0",
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "PcEngineCD.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/17",
+                "time": "09:40:06",
+                "bitstream_length": 2645780,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/ToadyM.PcEngineCD",
           "zip_layout": "cores/<id>"
         }
       ],
