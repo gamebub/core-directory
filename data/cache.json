@@ -1912,56 +1912,6 @@
       ],
       "warnings": []
     },
-    "878364025": {
-      "repo_id": 1495908403,
-      "repo": "Tsudakawa/Neo-Geo-Pocket-Color",
-      "release_id": 481228442,
-      "release_tag": "1.0.0",
-      "release_url": "https://github.com/Tsudakawa/Neo-Geo-Pocket-Color/releases/tag/1.0.0",
-      "published_at": "2026-12-14T07:08:24Z",
-      "allow_legacy": false,
-      "asset_id": 878364025,
-      "asset_name": "NGPC_GAMEBUB.zip",
-      "asset_size": 609282,
-      "asset_sha256": "e11709bfd49370eaf6a25146806198a4905d20b7f98fa418ff91b818804deaeb",
-      "asset_updated_at": "2026-12-14T07:17:51Z",
-      "download_url": "https://github.com/Tsudakawa/Neo-Geo-Pocket-Color/releases/download/1.0.0/NGPC_GAMEBUB.zip",
-      "scanned_at": "2026-12-15T23:28:40Z",
-      "cores": [
-        {
-          "id": "Toadym.NGPC",
-          "name": "Neo Geo Pocket Color",
-          "author": "Kitrinx / ToadyM",
-          "description": null,
-          "version": "1.0.0",
-          "release_date": null,
-          "url": null,
-          "license": null,
-          "min_firmware": "1.1.0-beta.4",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "bitstreams": {
-            "gamebub_rev4": {
-              "filename": "ngpc_rev4.bit",
-              "header": {
-                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
-                "part": "7a100tcsg324",
-                "date": "2026/12/13",
-                "time": "21:13:14",
-                "bitstream_length": 2295324,
-                "user_id": "B0100004",
-                "git_rev": null,
-                "fw_hash": null
-              }
-            }
-          },
-          "core_path": "cores/Toadym.NGPC",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
     "884785438": {
       "repo_id": 1472209201,
       "repo": "florin-byte/gamebub-saturn",
@@ -2157,6 +2107,56 @@
             }
           },
           "core_path": "cores/ToadyM.PcEngineCD",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "899611180": {
+      "repo_id": 1495908403,
+      "repo": "Tsudakawa/Neo-Geo-Pocket-Color",
+      "release_id": 487454258,
+      "release_tag": "1.0.1",
+      "release_url": "https://github.com/Tsudakawa/Neo-Geo-Pocket-Color/releases/tag/1.0.1",
+      "published_at": "2026-12-18T05:57:40Z",
+      "allow_legacy": false,
+      "asset_id": 899611180,
+      "asset_name": "NGPC_Gamebub.zip",
+      "asset_size": 658093,
+      "asset_sha256": "bef87df2a8f8d2f996840c5e61fbbeda2f18b4715d680d8a6de364efcfaed003",
+      "asset_updated_at": "2026-12-18T05:56:42Z",
+      "download_url": "https://github.com/Tsudakawa/Neo-Geo-Pocket-Color/releases/download/1.0.1/NGPC_Gamebub.zip",
+      "scanned_at": "2026-12-18T09:40:19Z",
+      "cores": [
+        {
+          "id": "Toadym.NGPC",
+          "name": "Neo Geo Pocket Color",
+          "author": "Kitrinx / ToadyM",
+          "description": null,
+          "version": "1.0.1",
+          "release_date": null,
+          "url": null,
+          "license": null,
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "ngpc_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/17",
+                "time": "21:04:17",
+                "bitstream_length": 2399900,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/Toadym.NGPC",
           "zip_layout": "cores/<id>"
         }
       ],
