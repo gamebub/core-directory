@@ -1531,56 +1531,6 @@
       ],
       "warnings": []
     },
-    "868884814": {
-      "repo_id": 1493222339,
-      "repo": "maturin44/Gamebub-MegaDrive-Core",
-      "release_id": 479216342,
-      "release_tag": "v0.1.0",
-      "release_url": "https://github.com/maturin44/Gamebub-MegaDrive-Core/releases/tag/v0.1.0",
-      "published_at": "2026-12-12T06:17:16Z",
-      "allow_legacy": false,
-      "asset_id": 868884814,
-      "asset_name": "Maturin44.MegaDrive-rev4.zip",
-      "asset_size": 667457,
-      "asset_sha256": "15e8602312a1f7c777102a9454d2619fd17f33d61b8c2424804234f020388f61",
-      "asset_updated_at": "2026-12-12T06:17:15Z",
-      "download_url": "https://github.com/maturin44/Gamebub-MegaDrive-Core/releases/download/v0.1.0/Maturin44.MegaDrive-rev4.zip",
-      "scanned_at": "2026-12-15T23:28:35Z",
-      "cores": [
-        {
-          "id": "Maturin44.MegaDrive",
-          "name": "Sega Mega Drive",
-          "author": "Maturin44",
-          "description": null,
-          "version": "0.1.0",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-3.0-or-later",
-          "min_firmware": "1.1.0",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "bitstreams": {
-            "gamebub_rev4": {
-              "filename": "megadrive_rev4.bit",
-              "header": {
-                "design": "top_handheld.frames;Generator=xc7frames2bit;UserID=B0100004;GitRev=b7c71a82522c;FwHash=412d0c65d125",
-                "part": "xc7a100tcsg324-1",
-                "date": "2026/12/12",
-                "time": "05:57:05",
-                "bitstream_length": 3825788,
-                "user_id": "B0100004",
-                "git_rev": "b7c71a82522c",
-                "fw_hash": "412d0c65d125"
-              }
-            }
-          },
-          "core_path": "cores/Maturin44.MegaDrive",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
     "871490817": {
       "repo_id": 1426467873,
       "repo": "florin-byte/gamebub-gg",
@@ -2012,106 +1962,6 @@
       ],
       "warnings": []
     },
-    "897734176": {
-      "repo_id": 1429210524,
-      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
-      "release_id": 484431327,
-      "release_tag": "1.0.3",
-      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.3",
-      "published_at": "2026-12-17T20:48:51Z",
-      "allow_legacy": false,
-      "asset_id": 897734176,
-      "asset_name": "PcEngine_Gamebub.zip",
-      "asset_size": 659183,
-      "asset_sha256": "3fede0391692073cfeff554bd68422b4ff9c90c502737edbb853ff5cbfcf0343",
-      "asset_updated_at": "2026-12-17T20:40:08Z",
-      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.3/PcEngine_Gamebub.zip",
-      "scanned_at": "2026-12-17T23:39:24Z",
-      "cores": [
-        {
-          "id": "ToadyM.PcEngine",
-          "name": "PC Engine",
-          "author": "MiSTer / Toady M",
-          "description": null,
-          "version": "1.0.3-sgx",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-2.0",
-          "min_firmware": "1.1.0-beta.4",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "bitstreams": {
-            "gamebub_rev4": {
-              "filename": "PcEngine.bit",
-              "header": {
-                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
-                "part": "7a100tcsg324",
-                "date": "2026/12/17",
-                "time": "12:04:28",
-                "bitstream_length": 2476868,
-                "user_id": "B0100004",
-                "git_rev": null,
-                "fw_hash": null
-              }
-            }
-          },
-          "core_path": "cores/ToadyM.PcEngine",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
-    "897751020": {
-      "repo_id": 1429210524,
-      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
-      "release_id": 484431327,
-      "release_tag": "1.0.3",
-      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.3",
-      "published_at": "2026-12-17T20:48:51Z",
-      "allow_legacy": false,
-      "asset_id": 897751020,
-      "asset_name": "PcEngineCD_Gamebub.zip",
-      "asset_size": 692009,
-      "asset_sha256": "91f50a017e83bc58c5e0a1375cd1919c5592598d5b7487bb79d8057d6be9a4ba",
-      "asset_updated_at": "2026-12-17T20:44:12Z",
-      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.3/PcEngineCD_Gamebub.zip",
-      "scanned_at": "2026-12-17T23:39:24Z",
-      "cores": [
-        {
-          "id": "ToadyM.PcEngineCD",
-          "name": "PC Engine CD",
-          "author": "MiSTer / Toady M",
-          "description": null,
-          "version": "1.0.3",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-2.0",
-          "min_firmware": "1.1.0-beta.4",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "bitstreams": {
-            "gamebub_rev4": {
-              "filename": "PcEngineCD.bit",
-              "header": {
-                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
-                "part": "7a100tcsg324",
-                "date": "2026/12/17",
-                "time": "09:40:06",
-                "bitstream_length": 2645780,
-                "user_id": "B0100004",
-                "git_rev": null,
-                "fw_hash": null
-              }
-            }
-          },
-          "core_path": "cores/ToadyM.PcEngineCD",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
     "899611180": {
       "repo_id": 1495908403,
       "repo": "Tsudakawa/Neo-Geo-Pocket-Color",
@@ -2157,6 +2007,156 @@
             }
           },
           "core_path": "cores/Toadym.NGPC",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "903063927": {
+      "repo_id": 1429210524,
+      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
+      "release_id": 484431327,
+      "release_tag": "1.0.3",
+      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.3",
+      "published_at": "2026-12-17T20:48:51Z",
+      "allow_legacy": false,
+      "asset_id": 903063927,
+      "asset_name": "PcEngine_Gamebub.zip",
+      "asset_size": 668846,
+      "asset_sha256": "4a787a75334f899fba794dae543633cbc894bfc49e526e9db17b527d3450f649",
+      "asset_updated_at": "2026-12-18T21:19:56Z",
+      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.3/PcEngine_Gamebub.zip",
+      "scanned_at": "2026-12-18T23:55:17Z",
+      "cores": [
+        {
+          "id": "ToadyM.PcEngine",
+          "name": "PC Engine",
+          "author": "MiSTer / Toady M",
+          "description": null,
+          "version": "1.0.3-sgx",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-2.0",
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "PcEngine.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/18",
+                "time": "12:00:11",
+                "bitstream_length": 2405296,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/ToadyM.PcEngine",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "903065322": {
+      "repo_id": 1429210524,
+      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
+      "release_id": 484431327,
+      "release_tag": "1.0.3",
+      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.3",
+      "published_at": "2026-12-17T20:48:51Z",
+      "allow_legacy": false,
+      "asset_id": 903065322,
+      "asset_name": "PcEngineCD_Gamebub.zip",
+      "asset_size": 696890,
+      "asset_sha256": "d89cce84288efa2e7c769fd4f2bdb1c30d06e6ec7f7aecdc62d4aef38d60565b",
+      "asset_updated_at": "2026-12-18T21:20:18Z",
+      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.3/PcEngineCD_Gamebub.zip",
+      "scanned_at": "2026-12-18T23:55:16Z",
+      "cores": [
+        {
+          "id": "ToadyM.PcEngineCD",
+          "name": "PC Engine CD",
+          "author": "MiSTer / Toady M",
+          "description": null,
+          "version": "1.0.3",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-2.0",
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "PcEngineCD.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/18",
+                "time": "10:59:09",
+                "bitstream_length": 2433916,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/ToadyM.PcEngineCD",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "903151126": {
+      "repo_id": 1493222339,
+      "repo": "maturin44/Gamebub-MegaDrive-Core",
+      "release_id": 488510207,
+      "release_tag": "v0.1.1",
+      "release_url": "https://github.com/maturin44/Gamebub-MegaDrive-Core/releases/tag/v0.1.1",
+      "published_at": "2026-12-18T21:44:04Z",
+      "allow_legacy": false,
+      "asset_id": 903151126,
+      "asset_name": "Maturin44.MegaDrive-rev4.zip",
+      "asset_size": 568060,
+      "asset_sha256": "9af2103b484be9777b0a864d6ad1d5f30167b46efd1d74e857dc64470e6163f7",
+      "asset_updated_at": "2026-12-18T21:44:03Z",
+      "download_url": "https://github.com/maturin44/Gamebub-MegaDrive-Core/releases/download/v0.1.1/Maturin44.MegaDrive-rev4.zip",
+      "scanned_at": "2026-12-18T23:55:13Z",
+      "cores": [
+        {
+          "id": "Maturin44.MegaDrive",
+          "name": "Sega Mega Drive",
+          "author": "Maturin44",
+          "description": null,
+          "version": "0.1.1",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "megadrive_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=884a0eb7;GitRev=e59dc20473b3;FwHash=412d0c65d125",
+                "part": "7a100tcsg324",
+                "date": "2026/12/18",
+                "time": "09:33:50",
+                "bitstream_length": 2266244,
+                "user_id": "B0100004",
+                "git_rev": "e59dc20473b3",
+                "fw_hash": "412d0c65d125"
+              }
+            }
+          },
+          "core_path": "cores/Maturin44.MegaDrive",
           "zip_layout": "cores/<id>"
         }
       ],
