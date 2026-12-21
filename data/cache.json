@@ -176,6 +176,16 @@
       "repo_id": 1495908403,
       "repo": "Tsudakawa/Neo-Geo-Pocket-Color",
       "requested_repo": "Tsudakawa/Neo-Geo-Pocket-Color"
+    },
+    "1505181183": {
+      "repo_id": 1505181183,
+      "repo": "florin-byte/gamebub-sms",
+      "requested_repo": "florin-byte/gamebub-sms"
+    },
+    "1505181494": {
+      "repo_id": 1505181494,
+      "repo": "florin-byte/gamebub-sg1000",
+      "requested_repo": "florin-byte/gamebub-sg1000"
     }
   },
   "assets": {
@@ -1531,56 +1541,6 @@
       ],
       "warnings": []
     },
-    "871490817": {
-      "repo_id": 1426467873,
-      "repo": "florin-byte/gamebub-gg",
-      "release_id": 479769199,
-      "release_tag": "v0.5.5",
-      "release_url": "https://github.com/florin-byte/gamebub-gg/releases/tag/v0.5.5",
-      "published_at": "2026-12-12T19:32:13Z",
-      "allow_legacy": false,
-      "asset_id": 871490817,
-      "asset_name": "gamegear-rev4-2026-12-12.zip",
-      "asset_size": 1204119,
-      "asset_sha256": "d91aabd1e2ce7da47010f3b2291a9bae9f650fa5dffd5e6748dc4afb18749a4b",
-      "asset_updated_at": "2026-12-12T19:32:10Z",
-      "download_url": "https://github.com/florin-byte/gamebub-gg/releases/download/v0.5.5/gamegear-rev4-2026-12-12.zip",
-      "scanned_at": "2026-12-15T23:28:30Z",
-      "cores": [
-        {
-          "id": "Retro-Bub.GG",
-          "name": "Game Gear",
-          "author": "MiSTer, Florin",
-          "description": "MiSTer Game Gear port with save states, Z80 Turbo, Extended Resolution, Integer and Nearest scaling, and Game Gear / Master System colors",
-          "version": "0.5.5",
-          "release_date": "2026-12-12",
-          "url": null,
-          "license": "GPL-3.0-only",
-          "min_firmware": "1.0.3",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "bitstreams": {
-            "gamebub_rev4": {
-              "filename": "gg-gamebub_rev4.bit",
-              "header": {
-                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=0a2ad0f6;GitRev=35a7c95e1450",
-                "part": "7a100tcsg324",
-                "date": "2026/12/11",
-                "time": "22:41:34",
-                "bitstream_length": 2067064,
-                "user_id": "B0100004",
-                "git_rev": "35a7c95e1450",
-                "fw_hash": null
-              }
-            }
-          },
-          "core_path": "cores/Retro-Bub.GG",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
     "872152933": {
       "repo_id": 1354828824,
       "repo": "neutralinsomniac/gamebub",
@@ -2157,6 +2117,156 @@
             }
           },
           "core_path": "cores/Maturin44.MegaDrive",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "914174947": {
+      "repo_id": 1426467873,
+      "repo": "florin-byte/gamebub-gg",
+      "release_id": 490744727,
+      "release_tag": "v0.5.6",
+      "release_url": "https://github.com/florin-byte/gamebub-gg/releases/tag/v0.5.6",
+      "published_at": "2026-12-21T05:28:55Z",
+      "allow_legacy": false,
+      "asset_id": 914174947,
+      "asset_name": "gamegear-rev4-2026-12-20.zip",
+      "asset_size": 1192264,
+      "asset_sha256": "9598db8613c5c01a5a41bf84ca2e12146314b39a601388173c7748c0989ed676",
+      "asset_updated_at": "2026-12-21T05:28:51Z",
+      "download_url": "https://github.com/florin-byte/gamebub-gg/releases/download/v0.5.6/gamegear-rev4-2026-12-20.zip",
+      "scanned_at": "2026-12-21T06:14:39Z",
+      "cores": [
+        {
+          "id": "Retro-Bub.GG",
+          "name": "Game Gear",
+          "author": "MiSTer, Florin",
+          "description": "MiSTer Game Gear port with save states, Z80 Turbo, Extended Resolution, Integer and Nearest scaling, and Game Gear / Master System colors",
+          "version": "0.5.6",
+          "release_date": "2026-12-20",
+          "url": null,
+          "license": "GPL-3.0-only",
+          "min_firmware": "1.0.3",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "gg-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=699214d2;GitRev=09529ae5f4a2",
+                "part": "7a100tcsg324",
+                "date": "2026/12/20",
+                "time": "22:10:56",
+                "bitstream_length": 2110524,
+                "user_id": "B0100004",
+                "git_rev": "09529ae5f4a2",
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/Retro-Bub.GG",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "914189164": {
+      "repo_id": 1505181183,
+      "repo": "florin-byte/gamebub-sms",
+      "release_id": 490747747,
+      "release_tag": "v0.1.0",
+      "release_url": "https://github.com/florin-byte/gamebub-sms/releases/tag/v0.1.0",
+      "published_at": "2026-12-21T05:33:11Z",
+      "allow_legacy": false,
+      "asset_id": 914189164,
+      "asset_name": "mastersystem-rev4-2026-12-20.zip",
+      "asset_size": 1269142,
+      "asset_sha256": "ce45d4d21feead4c0dfc03774cc2e474ec80d64899f6a9b270c195d071823a31",
+      "asset_updated_at": "2026-12-21T05:33:07Z",
+      "download_url": "https://github.com/florin-byte/gamebub-sms/releases/download/v0.1.0/mastersystem-rev4-2026-12-20.zip",
+      "scanned_at": "2026-12-21T06:14:42Z",
+      "cores": [
+        {
+          "id": "Retro-Bub.SMS",
+          "name": "Master System",
+          "author": "MiSTer, Florin",
+          "description": "MiSTer Master System port with FM sound, save states, Z80 Turbo, PAL and NTSC, and Integer and Nearest scaling",
+          "version": "0.1.0",
+          "release_date": "2026-12-20",
+          "url": null,
+          "license": "GPL-3.0-only",
+          "min_firmware": "1.0.3",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "sms-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=68b29cef;GitRev=09529ae5f4a2",
+                "part": "7a100tcsg324",
+                "date": "2026/12/20",
+                "time": "22:00:35",
+                "bitstream_length": 2420532,
+                "user_id": "B0100004",
+                "git_rev": "09529ae5f4a2",
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/Retro-Bub.SMS",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "914189721": {
+      "repo_id": 1505181494,
+      "repo": "florin-byte/gamebub-sg1000",
+      "release_id": 490747863,
+      "release_tag": "v0.1.0",
+      "release_url": "https://github.com/florin-byte/gamebub-sg1000/releases/tag/v0.1.0",
+      "published_at": "2026-12-21T05:33:21Z",
+      "allow_legacy": false,
+      "asset_id": 914189721,
+      "asset_name": "sg1000-rev4-2026-12-20.zip",
+      "asset_size": 1269122,
+      "asset_sha256": "de349b6afc4d1dd07a41e003fe5bd7ac7c291def758c78786a8d79c3727c5162",
+      "asset_updated_at": "2026-12-21T05:33:17Z",
+      "download_url": "https://github.com/florin-byte/gamebub-sg1000/releases/download/v0.1.0/sg1000-rev4-2026-12-20.zip",
+      "scanned_at": "2026-12-21T06:14:41Z",
+      "cores": [
+        {
+          "id": "Retro-Bub.SG1000",
+          "name": "SG-1000",
+          "author": "MiSTer, Florin",
+          "description": "MiSTer Master System port running SG-1000 games with the TMS9918 palette, save states, and Integer and Nearest scaling",
+          "version": "0.1.0",
+          "release_date": "2026-12-20",
+          "url": null,
+          "license": "GPL-3.0-only",
+          "min_firmware": "1.0.3",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "sg1000-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=68b29cef;GitRev=09529ae5f4a2",
+                "part": "7a100tcsg324",
+                "date": "2026/12/20",
+                "time": "22:00:35",
+                "bitstream_length": 2420532,
+                "user_id": "B0100004",
+                "git_rev": "09529ae5f4a2",
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/Retro-Bub.SG1000",
           "zip_layout": "cores/<id>"
         }
       ],
