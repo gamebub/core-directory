@@ -18,12 +18,14 @@ import json
 import os
 import posixpath
 import re
+import struct
 import sys
 import tomllib
 import urllib.error
 import urllib.parse
 import urllib.request
 import zipfile
+from collections.abc import Callable
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -32,7 +34,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 REPOS_PATH = ROOT_DIR / "repos.toml"
 CACHE_PATH = ROOT_DIR / "data" / "cache.json"
 
-CACHE_SCHEMA_VERSION = 2
+CACHE_SCHEMA_VERSION = 3
 # TODO: Remove LEGACY_RELEASE_CUTOFF / allow_legacy once existing pre-cutoff repos
 # publish updated releases using the strict root layout, metadata.version, and min_firmware.
 # Releases published strictly before this UTC timestamp may use nested legacy zip paths
@@ -42,7 +44,9 @@ LEGACY_RELEASE_CUTOFF = "2026-11-23T00:00:00Z"
 
 MAX_ZIP_BYTES = 64 * 1024 * 1024  # 64 MiB safety cap per asset
 MAX_CORE_JSON_BYTES = 256 * 1024  # 256 KiB safety cap per core.json
+MAX_BITSTREAM_HEADER_BYTES = 8192  # Xilinx .bit header tags sit in the first few hundred bytes
 MAX_BITSTREAMS = 16
+XILINX_BIT_SYNC = b"\x00\x09\x0f\xf0\x0f\xf0\x0f\xf0\x0f\xf0\x00\x00\x01"
 MAX_DESCRIPTION_BYTES = 256
 MAX_URL_BYTES = 128
 TEMPLATE_CORE_IDS = {"Demo.DemoCore"}
@@ -256,6 +260,58 @@ def is_valid_core_id(core_id: str) -> bool:
     return True
 
 
+def parse_bitstream_header(data: bytes) -> dict[str, Any] | None:
+    """Parse a Xilinx .bit header prefix into raw tags and key design fields."""
+    if not data.startswith(XILINX_BIT_SYNC):
+        return None
+
+    pos = len(XILINX_BIT_SYNC)
+    tags: dict[str, str] = {}
+    bitstream_length: int | None = None
+
+    while pos < len(data):
+        tag = chr(data[pos])
+        pos += 1
+
+        if tag == "e":
+            if pos + 4 > len(data):
+                return None
+            (bitstream_length,) = struct.unpack(">I", data[pos : pos + 4])
+            break
+
+        if pos + 2 > len(data):
+            return None
+        (length,) = struct.unpack(">H", data[pos : pos + 2])
+        pos += 2
+        if pos + length > len(data):
+            return None
+        val = data[pos : pos + length].rstrip(b"\x00").decode("utf-8", errors="replace")
+        pos += length
+        tags[tag] = val
+
+    if not tags and bitstream_length is None:
+        return None
+
+    design = tags.get("a")
+    design_kv: dict[str, str] = {}
+    if design:
+        for segment in design.split(";"):
+            if "=" in segment:
+                k, v = segment.split("=", 1)
+                design_kv[k.strip()] = v.strip()
+
+    return {
+        "design": design,
+        "part": tags.get("b"),
+        "date": tags.get("c"),
+        "time": tags.get("d"),
+        "bitstream_length": bitstream_length,
+        "user_id": design_kv.get("UserID") or None,
+        "git_rev": design_kv.get("GitRev") or None,
+        "fw_hash": design_kv.get("FwHash") or None,
+    }
+
+
 def validate_core_json(
     raw_bytes: bytes,
     folder_name: str,
@@ -264,6 +320,7 @@ def validate_core_json(
     *,
     require_version: bool = False,
     require_min_firmware: bool = False,
+    bitstream_reader: Callable[[str], bytes] | None = None,
 ) -> tuple[dict[str, Any] | None, str | None]:
     """Validate core.json against Game Bub firmware rules and zip contents.
 
@@ -319,6 +376,7 @@ def validate_core_json(
 
     targets: list[str] = []
     seen_targets: set[str] = set()
+    bitstreams_meta: dict[str, dict[str, Any]] = {}
     for idx, bs in enumerate(bitstreams):
         if not isinstance(bs, dict):
             return None, f"bitstreams[{idx}] must be an object"
@@ -347,6 +405,16 @@ def validate_core_json(
         if target not in seen_targets:
             seen_targets.add(target)
             targets.append(target)
+            header = None
+            if bitstream_reader is not None:
+                try:
+                    header = parse_bitstream_header(bitstream_reader(expected_zip_path))
+                except (zipfile.BadZipFile, RuntimeError, OSError, EOFError):
+                    header = None
+            bitstreams_meta[target] = {
+                "filename": filename,
+                "header": header,
+            }
 
     def validate_opt_str(key: str, max_bytes: int) -> tuple[str | None, str | None]:
         val = metadata.get(key)
@@ -407,6 +475,7 @@ def validate_core_json(
             "license": license_str,
             "min_firmware": min_firmware,
             "targets": targets,
+            "bitstreams": bitstreams_meta,
             "core_path": core_dir,
         },
         None,
@@ -479,6 +548,10 @@ def inspect_zip_bytes(
         if stats_out is not None:
             stats_out["total"] = len(candidates)
 
+        def read_bitstream_prefix(norm_zip_path: str) -> bytes:
+            with zf.open(normalized_to_orig[norm_zip_path]) as bf:
+                return bf.read(MAX_BITSTREAM_HEADER_BYTES)
+
         seen_ids: set[str] = set()
         for norm_path, core_dir, folder, layout in candidates:
             info = zf.getinfo(normalized_to_orig[norm_path])
@@ -499,6 +572,7 @@ def inspect_zip_bytes(
                 zip_files,
                 require_version=not allow_legacy,
                 require_min_firmware=not allow_legacy,
+                bitstream_reader=read_bitstream_prefix,
             )
             if err is not None:
                 warnings.append(f"{norm_path}: {err}")

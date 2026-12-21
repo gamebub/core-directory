@@ -62,6 +62,18 @@ assets = [
 ]
 
 [[repos]]
+repo = "florin-byte/gamebub-sg1000"
+assets = [
+  '-rev4-.*\.zip$',
+]
+
+[[repos]]
+repo = "florin-byte/gamebub-sms"
+assets = [
+  '-rev4-.*\.zip$',
+]
+
+[[repos]]
 repo = "HRuivo/core-chip8"
 
 [[repos]]
