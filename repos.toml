@@ -50,6 +50,12 @@ assets = [
 ]
 
 [[repos]]
+repo = "florin-byte/gamebub-jaguar"
+assets = [
+  '-rev4-.*\.zip$',
+]
+
+[[repos]]
 repo = "florin-byte/gamebub-lynx"
 assets = [
   '-rev4-.*\.zip$',
