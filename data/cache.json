@@ -1822,106 +1822,6 @@
       ],
       "warnings": []
     },
-    "884785438": {
-      "repo_id": 1472209201,
-      "repo": "florin-byte/gamebub-saturn",
-      "release_id": 483115986,
-      "release_tag": "v0.5.1",
-      "release_url": "https://github.com/florin-byte/gamebub-saturn/releases/tag/v0.5.1",
-      "published_at": "2026-12-15T11:27:43Z",
-      "allow_legacy": false,
-      "asset_id": 884785438,
-      "asset_name": "saturn-rev4-2026-12-12.zip",
-      "asset_size": 1741861,
-      "asset_sha256": "a5232449697d51767299c6586c163e9d7fe21d755f015b427e700237faccf2aa",
-      "asset_updated_at": "2026-12-15T11:27:37Z",
-      "download_url": "https://github.com/florin-byte/gamebub-saturn/releases/download/v0.5.1/saturn-rev4-2026-12-12.zip",
-      "scanned_at": "2026-12-15T23:28:33Z",
-      "cores": [
-        {
-          "id": "Retro-Bub.Saturn",
-          "name": "Sega Saturn",
-          "author": "MiSTer, Florin",
-          "description": "MiSTer Sega Saturn port for rev4: CD games from one bin with its cue, audio tracks, backup memory saves",
-          "version": "0.5.0",
-          "release_date": "2026-12-12",
-          "url": null,
-          "license": null,
-          "min_firmware": "1.0.3",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "bitstreams": {
-            "gamebub_rev4": {
-              "filename": "saturn-gamebub_rev4.bit",
-              "header": {
-                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=3b9f25df",
-                "part": "7a100tcsg324",
-                "date": "2026/12/11",
-                "time": "22:33:54",
-                "bitstream_length": 3261336,
-                "user_id": "B0100004",
-                "git_rev": null,
-                "fw_hash": null
-              }
-            }
-          },
-          "core_path": "cores/Retro-Bub.Saturn",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
-    "890714385": {
-      "repo_id": 1472209201,
-      "repo": "florin-byte/gamebub-saturn",
-      "release_id": 483115986,
-      "release_tag": "v0.5.1",
-      "release_url": "https://github.com/florin-byte/gamebub-saturn/releases/tag/v0.5.1",
-      "published_at": "2026-12-15T11:27:43Z",
-      "allow_legacy": false,
-      "asset_id": 890714385,
-      "asset_name": "saturn-rev4-retrobub-2026-12-16.zip",
-      "asset_size": 1741537,
-      "asset_sha256": "9fcc5d543eaf352851cd9c6643f9202e8cde8a36c7f7578e06f4dad867389a8d",
-      "asset_updated_at": "2026-12-16T13:55:08Z",
-      "download_url": "https://github.com/florin-byte/gamebub-saturn/releases/download/v0.5.1/saturn-rev4-retrobub-2026-12-16.zip",
-      "scanned_at": "2026-12-16T21:06:45Z",
-      "cores": [
-        {
-          "id": "Retro-Bub.Saturn",
-          "name": "Sega Saturn",
-          "author": "MiSTer, Florin",
-          "description": "MiSTer Sega Saturn port for rev4: CD games from cue/bin/iso/chd with audio tracks, backup memory saves. Needs Retro Bub firmware",
-          "version": "0.5.1",
-          "release_date": "2026-12-16",
-          "url": null,
-          "license": null,
-          "min_firmware": "1.0.3",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "bitstreams": {
-            "gamebub_rev4": {
-              "filename": "saturn-gamebub_rev4.bit",
-              "header": {
-                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=3b9f25df",
-                "part": "7a100tcsg324",
-                "date": "2026/12/11",
-                "time": "22:33:54",
-                "bitstream_length": 3261336,
-                "user_id": "B0100004",
-                "git_rev": null,
-                "fw_hash": null
-              }
-            }
-          },
-          "core_path": "cores/Retro-Bub.Saturn",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
     "899611180": {
       "repo_id": 1495908403,
       "repo": "Tsudakawa/Neo-Geo-Pocket-Color",
@@ -2267,6 +2167,56 @@
             }
           },
           "core_path": "cores/Retro-Bub.SG1000",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "914337255": {
+      "repo_id": 1472209201,
+      "repo": "florin-byte/gamebub-saturn",
+      "release_id": 483115986,
+      "release_tag": "v0.5.1",
+      "release_url": "https://github.com/florin-byte/gamebub-saturn/releases/tag/v0.5.1",
+      "published_at": "2026-12-15T11:27:43Z",
+      "allow_legacy": false,
+      "asset_id": 914337255,
+      "asset_name": "saturn-rev4-2026-12-21.zip",
+      "asset_size": 3455317,
+      "asset_sha256": "fdcbe9ef2035334f35d4578b4363ec50edce5546da872eafc3b563d114780613",
+      "asset_updated_at": "2026-12-21T06:15:24Z",
+      "download_url": "https://github.com/florin-byte/gamebub-saturn/releases/download/v0.5.1/saturn-rev4-2026-12-21.zip",
+      "scanned_at": "2026-12-21T07:56:03Z",
+      "cores": [
+        {
+          "id": "Retro-Bub.Saturn",
+          "name": "Sega Saturn",
+          "author": "MiSTer, Florin",
+          "description": "MiSTer Sega Saturn port for rev4: CD games from one bin with its cue, audio tracks, backup memory saves",
+          "version": "0.5.0",
+          "release_date": "2026-12-12",
+          "url": null,
+          "license": null,
+          "min_firmware": "1.0.3",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "saturn-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=3b9f25df",
+                "part": "7a100tcsg324",
+                "date": "2026/12/11",
+                "time": "22:33:54",
+                "bitstream_length": 3261336,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/Retro-Bub.Saturn",
           "zip_layout": "cores/<id>"
         }
       ],
