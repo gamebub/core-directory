@@ -95,6 +95,9 @@ assets = [
 ]
 
 [[repos]]
+repo = "Tsudakawa/Gamebub-Input-Tester"
+
+[[repos]]
 repo = "Tsudakawa/Neo-Geo-Pocket-Color"
 
 [[repos]]
