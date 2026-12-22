@@ -1982,56 +1982,6 @@
       ],
       "warnings": []
     },
-    "903065322": {
-      "repo_id": 1429210524,
-      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
-      "release_id": 484431327,
-      "release_tag": "1.0.3",
-      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.3",
-      "published_at": "2026-12-17T20:48:51Z",
-      "allow_legacy": false,
-      "asset_id": 903065322,
-      "asset_name": "PcEngineCD_Gamebub.zip",
-      "asset_size": 696890,
-      "asset_sha256": "d89cce84288efa2e7c769fd4f2bdb1c30d06e6ec7f7aecdc62d4aef38d60565b",
-      "asset_updated_at": "2026-12-18T21:20:18Z",
-      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.3/PcEngineCD_Gamebub.zip",
-      "scanned_at": "2026-12-18T23:55:16Z",
-      "cores": [
-        {
-          "id": "ToadyM.PcEngineCD",
-          "name": "PC Engine CD",
-          "author": "MiSTer / Toady M",
-          "description": null,
-          "version": "1.0.3",
-          "release_date": null,
-          "url": null,
-          "license": "GPL-2.0",
-          "min_firmware": "1.1.0-beta.4",
-          "targets": [
-            "gamebub_rev4"
-          ],
-          "bitstreams": {
-            "gamebub_rev4": {
-              "filename": "PcEngineCD.bit",
-              "header": {
-                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
-                "part": "7a100tcsg324",
-                "date": "2026/12/18",
-                "time": "10:59:09",
-                "bitstream_length": 2433916,
-                "user_id": "B0100004",
-                "git_rev": null,
-                "fw_hash": null
-              }
-            }
-          },
-          "core_path": "cores/ToadyM.PcEngineCD",
-          "zip_layout": "cores/<id>"
-        }
-      ],
-      "warnings": []
-    },
     "903151126": {
       "repo_id": 1493222339,
       "repo": "maturin44/Gamebub-MegaDrive-Core",
@@ -2327,6 +2277,56 @@
             }
           },
           "core_path": "cores/Retro-Bub.Saturn",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "919611024": {
+      "repo_id": 1429210524,
+      "repo": "Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub",
+      "release_id": 484431327,
+      "release_tag": "1.0.3",
+      "release_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/tag/1.0.3",
+      "published_at": "2026-12-17T20:48:51Z",
+      "allow_legacy": false,
+      "asset_id": 919611024,
+      "asset_name": "PcEngineCD_Gamebub.zip",
+      "asset_size": 696657,
+      "asset_sha256": "cf4c6b2c1b2bf2bbd9a66ae8fb99652c839d76f145d3db9e6d0992950c7515de",
+      "asset_updated_at": "2026-12-22T04:49:56Z",
+      "download_url": "https://github.com/Tsudakawa/PcEngine-TG-16-Mister-port-for-Game-Bub/releases/download/1.0.3/PcEngineCD_Gamebub.zip",
+      "scanned_at": "2026-12-22T07:05:28Z",
+      "cores": [
+        {
+          "id": "ToadyM.PcEngineCD",
+          "name": "PC Engine CD",
+          "author": "MiSTer / Toady M",
+          "description": null,
+          "version": "1.0.3",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-2.0",
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "PcEngineCD.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/18",
+                "time": "10:59:09",
+                "bitstream_length": 2433916,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/ToadyM.PcEngineCD",
           "zip_layout": "cores/<id>"
         }
       ],
