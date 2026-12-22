@@ -157,6 +157,11 @@
       "repo": "yankaihero/gamebub-boogiewings",
       "requested_repo": "yankaihero/gamebub-boogiewings"
     },
+    "1485024197": {
+      "repo_id": 1485024197,
+      "repo": "florin-byte/gamebub-jaguar",
+      "requested_repo": "florin-byte/gamebub-jaguar"
+    },
     "1490604309": {
       "repo_id": 1490604309,
       "repo": "Tsudakawa/Taito-Aska-Arcade-Mister-Core-for-Game-Bub",
@@ -186,6 +191,11 @@
       "repo_id": 1505181494,
       "repo": "florin-byte/gamebub-sg1000",
       "requested_repo": "florin-byte/gamebub-sg1000"
+    },
+    "1505185190": {
+      "repo_id": 1505185190,
+      "repo": "Tsudakawa/Gamebub-Input-Tester",
+      "requested_repo": "Tsudakawa/Gamebub-Input-Tester"
     }
   },
   "assets": {
@@ -1541,6 +1551,56 @@
       ],
       "warnings": []
     },
+    "871538294": {
+      "repo_id": 1485024197,
+      "repo": "florin-byte/gamebub-jaguar",
+      "release_id": 479775774,
+      "release_tag": "v0.2.0",
+      "release_url": "https://github.com/florin-byte/gamebub-jaguar/releases/tag/v0.2.0",
+      "published_at": "2026-12-12T19:39:52Z",
+      "allow_legacy": false,
+      "asset_id": 871538294,
+      "asset_name": "jaguar-rev4-2026-12-12.zip",
+      "asset_size": 777650,
+      "asset_sha256": "960fa3a5656aad5f21250e213d29ff2cfd16f68fb48714d268352151cd1ebd82",
+      "asset_updated_at": "2026-12-12T19:46:50Z",
+      "download_url": "https://github.com/florin-byte/gamebub-jaguar/releases/download/v0.2.0/jaguar-rev4-2026-12-12.zip",
+      "scanned_at": "2026-12-22T00:04:33Z",
+      "cores": [
+        {
+          "id": "Retro-Bub.Jaguar",
+          "name": "Atari Jaguar",
+          "author": "MiSTer, mmnbass, Florin",
+          "description": "Atari Jaguar for rev2 and rev4, cartridge games. Port of the MiSTer core by way of the Analogue Pocket port.",
+          "version": "0.2.0",
+          "release_date": "2026-12-12",
+          "url": null,
+          "license": null,
+          "min_firmware": "1.0.3",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "jaguar-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=030619d6",
+                "part": "7a100tcsg324",
+                "date": "2026/12/11",
+                "time": "23:18:56",
+                "bitstream_length": 2573732,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/Retro-Bub.Jaguar",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
     "872152933": {
       "repo_id": 1354828824,
       "repo": "neutralinsomniac/gamebub",
@@ -2167,6 +2227,56 @@
             }
           },
           "core_path": "cores/Retro-Bub.SG1000",
+          "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "914336133": {
+      "repo_id": 1505185190,
+      "repo": "Tsudakawa/Gamebub-Input-Tester",
+      "release_id": 490780410,
+      "release_tag": "0.0.1",
+      "release_url": "https://github.com/Tsudakawa/Gamebub-Input-Tester/releases/tag/0.0.1",
+      "published_at": "2026-12-21T06:15:41Z",
+      "allow_legacy": false,
+      "asset_id": 914336133,
+      "asset_name": "buttoncheck_Gamebub.zip",
+      "asset_size": 209072,
+      "asset_sha256": "a24e4bd83a784964b2a474f79de6dd3ea041d1dbf4e55bc796640b2fe5716c4e",
+      "asset_updated_at": "2026-12-21T06:15:08Z",
+      "download_url": "https://github.com/Tsudakawa/Gamebub-Input-Tester/releases/download/0.0.1/buttoncheck_Gamebub.zip",
+      "scanned_at": "2026-12-22T00:04:39Z",
+      "cores": [
+        {
+          "id": "Toadym.ButtonTest",
+          "name": "Gamebub Input Tester",
+          "author": "toadyM /Tools",
+          "description": "Button test Tool.",
+          "version": "0.0.1",
+          "release_date": null,
+          "url": null,
+          "license": "GPL-2.0",
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "ButtonTest.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2018.2;GitRev=",
+                "part": "7a100tcsg324",
+                "date": "2026/12/20",
+                "time": "20:42:35",
+                "bitstream_length": 1888184,
+                "user_id": "B0100004",
+                "git_rev": null,
+                "fw_hash": null
+              }
+            }
+          },
+          "core_path": "cores/Toadym.ButtonTest",
           "zip_layout": "cores/<id>"
         }
       ],
