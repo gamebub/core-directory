@@ -20,6 +20,12 @@ repo = "apolkosnik/3DO_GameBub"
 repo = "apolkosnik/Minimig_GameBub"
 
 [[repos]]
+repo = "bazset/GameBub_BAZSET"
+assets = [
+  '^.*_GameBub\.zip$',
+]
+
+[[repos]]
 repo = "bobbobbaobab/gamebub-mister-gba"
 
 [[repos]]
