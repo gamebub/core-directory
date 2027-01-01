@@ -89,6 +89,9 @@ repo = "maturin44/Gamebub-MegaDrive-Core"
 repo = "neutralinsomniac/gamebub"
 
 [[repos]]
+repo = "SDNick484/gamebub-32x"
+
+[[repos]]
 repo = "soiaf/WavPack-FPGA"
 assets = [
   '^soiaf\.WavPack\.zip$',
