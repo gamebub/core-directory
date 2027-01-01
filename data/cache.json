@@ -182,6 +182,11 @@
       "repo": "Tsudakawa/Neo-Geo-Pocket-Color",
       "requested_repo": "Tsudakawa/Neo-Geo-Pocket-Color"
     },
+    "1497394768": {
+      "repo_id": 1497394768,
+      "repo": "SDNick484/gamebub-32x",
+      "requested_repo": "SDNick484/gamebub-32x"
+    },
     "1505181183": {
       "repo_id": 1505181183,
       "repo": "florin-byte/gamebub-sms",
@@ -2327,6 +2332,56 @@
             }
           },
           "core_path": "jeremy.SNES",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "986281365": {
+      "repo_id": 1497394768,
+      "repo": "SDNick484/gamebub-32x",
+      "release_id": 506983290,
+      "release_tag": "v0.3.0",
+      "release_url": "https://github.com/SDNick484/gamebub-32x/releases/tag/v0.3.0",
+      "published_at": "2027-01-01T22:40:49Z",
+      "allow_legacy": false,
+      "asset_id": 986281365,
+      "asset_name": "SDNick484.Sega32X-0.3.0.zip",
+      "asset_size": 905220,
+      "asset_sha256": "2c42d3974f3a0bacb784251ae9719659085a63a854017be0e8990fe0b3fec452",
+      "asset_updated_at": "2027-01-01T22:40:49Z",
+      "download_url": "https://github.com/SDNick484/gamebub-32x/releases/download/v0.3.0/SDNick484.Sega32X-0.3.0.zip",
+      "scanned_at": "2027-01-01T23:10:13Z",
+      "cores": [
+        {
+          "id": "SDNick484.Sega32X",
+          "name": "Sega 32X",
+          "author": "SDNick484",
+          "description": "Sega 32X and Genesis / Mega Drive. Needs the three 32X BIOS files in the core's folder. Cartridge saves are kept next to the game, as .sav files.",
+          "version": "0.3.0",
+          "release_date": null,
+          "url": "https://github.com/SDNick484/gamebub-32x",
+          "license": "GPL-3.0",
+          "min_firmware": "1.1.0-beta.5",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "bitstreams": {
+            "gamebub_rev4": {
+              "filename": "sega32x-gamebub_rev4.bit",
+              "header": {
+                "design": "top_handheld;COMPRESS=TRUE;UserID=B0100004;Version=2025.2;SW_CRC=dfdae8fd;GitRev=c3477142219b;FwHash=412d0c65d125",
+                "part": "7a100tcsg324",
+                "date": "2027/01/01",
+                "time": "12:52:43",
+                "bitstream_length": 2734104,
+                "user_id": "B0100004",
+                "git_rev": "c3477142219b",
+                "fw_hash": "412d0c65d125"
+              }
+            }
+          },
+          "core_path": "SDNick484.Sega32X",
           "zip_layout": "<id>"
         }
       ],
